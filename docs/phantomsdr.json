@@ -7,7 +7,7 @@
         "lon": -74.97210887312123,
         "comment": "K3FEF - K3FEF & W3TKP Radio Ranch in Milford PA",
         "url": "http://ubersdr.k3fef.com/",
-        "users": 51,
+        "users": 48,
         "maxusers": 200,
         "loc": "FN21mh",
         "country": "Dingman Township, United States",
@@ -67,7 +67,7 @@
         "lon": -83.96996650644694,
         "comment": "NY4Q - RX888MKII / Fan Dipole",
         "url": "http://websdr.lumpkinschools.com/",
-        "users": 21,
+        "users": 18,
         "maxusers": 500,
         "loc": "EM84am",
         "country": "Dahlonega, United States",
@@ -82,32 +82,12 @@
     {
         "type": "latlon",
         "mode": "PhantomSDR",
-        "id": "phantomsdr.no-ip.org:8900",
-        "lat": 37.98047375448234,
-        "lon": 23.803596475165943,
-        "comment": "SV1BTL Athens, GR",
-        "url": "http://phantomsdr.no-ip.org:8900/",
-        "users": 16,
-        "maxusers": 100,
-        "loc": "KM17vx",
-        "country": "Municipal Unit of Papagou, Greece",
-        "device": "PhantomSDR+ v.6.0.0",
-        "coverage": [
-            [
-                0,
-                29999994
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
         "id": "phantomsdr.rigiremote.ch",
         "lat": 47.188952964065,
         "lon": 8.46138971541924,
         "comment": "HB9RYZ-1 - UberSDR Rigi Scheidegg at 1'660m 0-30 MHz - RX888 - Wellbrook Loop",
         "url": "http://phantomsdr.rigiremote.ch/",
-        "users": 12,
+        "users": 11,
         "maxusers": 50,
         "loc": "JN47fe",
         "country": "Cham, Switzerland",
@@ -142,12 +122,32 @@
     {
         "type": "latlon",
         "mode": "PhantomSDR",
+        "id": "websdr.heppen.be",
+        "lat": 51.106168955519955,
+        "lon": 5.189557106889448,
+        "comment": "HEPPEN - Wideband Websdr by Bas ON5HB and Marian ON3MS",
+        "url": "http://websdr.heppen.be/",
+        "users": 10,
+        "maxusers": 50,
+        "loc": "JO21oc",
+        "country": "Leopoldsburg, Belgium",
+        "device": "UberSDR 0.1.69",
+        "coverage": [
+            [
+                10000,
+                30000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
         "id": "ea8-df4ue.tunnel.ubersdr.org",
         "lat": 28.641185740444037,
         "lon": -13.883843213550012,
         "comment": "EA8-DF4UE - RX888@Loop",
         "url": "http://ea8-df4ue.tunnel.ubersdr.org/",
-        "users": 11,
+        "users": 9,
         "maxusers": 100,
         "loc": "IL38bp",
         "country": "La Oliva, Spain",
@@ -162,12 +162,32 @@
     {
         "type": "latlon",
         "mode": "PhantomSDR",
+        "id": "appr.org.br:8907",
+        "lat": -23.110318799114978,
+        "lon": -48.3616999313344,
+        "comment": "PARDINHO FernSDR",
+        "url": "http://appr.org.br:8907/",
+        "users": 9,
+        "maxusers": 200,
+        "loc": "GG56TV",
+        "country": "Pardinho, Brazil",
+        "device": "FernSDR",
+        "coverage": [
+            [
+                126000,
+                10490006000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
         "id": "ea8bfk.tunnel.ubersdr.org",
         "lat": 28.586030708781564,
         "lon": -13.861960555428396,
         "comment": "EA8BFK - SDR with Loop",
         "url": "http://ea8bfk.tunnel.ubersdr.org/",
-        "users": 11,
+        "users": 9,
         "maxusers": 40,
         "loc": "IL38bo",
         "country": "La Oliva, Spain",
@@ -187,7 +207,7 @@
         "lon": -59.79660967421989,
         "comment": "LU5DNP Saladillo-Argentina",
         "url": "http://lu5dnpwebsdr.sytes.net:8901/",
-        "users": 10,
+        "users": 8,
         "maxusers": 100,
         "loc": "GF04ci",
         "country": "Saladillo, Argentina",
@@ -202,12 +222,32 @@
     {
         "type": "latlon",
         "mode": "PhantomSDR",
+        "id": "websdr.fi",
+        "lat": 61.39612722209507,
+        "lon": 21.884236896314945,
+        "comment": "OH1E WebSDR Finland \u00b7 Ulvila",
+        "url": "http://websdr.fi/",
+        "users": 8,
+        "maxusers": 100,
+        "loc": "KP01WJ",
+        "country": "Nakkila, Finland",
+        "device": "WebSDR",
+        "coverage": [
+            [
+                1805000,
+                435024000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
         "id": "sv2srx.hopto.org:8901",
         "lat": 40.468665102616924,
         "lon": 23.619786602578774,
         "comment": "SV2SRX Neochori, GR",
         "url": "http://sv2srx.hopto.org:8901/",
-        "users": 7,
+        "users": 6,
         "maxusers": 100,
         "loc": "KN10tl",
         "country": "Arnea, Greece",
@@ -242,15 +282,35 @@
     {
         "type": "latlon",
         "mode": "PhantomSDR",
-        "id": "sv1btl.tunnel.ubersdr.org",
-        "lat": 38.00666716258488,
-        "lon": 23.803859540703442,
-        "comment": "SV1BTL - SV1BTL UberSDR",
-        "url": "http://sv1btl.tunnel.ubersdr.org/",
-        "users": 6,
-        "maxusers": 50,
-        "loc": "KM18va",
-        "country": "Municipality of Chalandri, Greece",
+        "id": "pu5asf.tunnel.ubersdr.org",
+        "lat": -27.65199217975128,
+        "lon": -48.70769214923324,
+        "comment": "PU5ASF - RX888MK2",
+        "url": "http://pu5asf.tunnel.ubersdr.org/",
+        "users": 5,
+        "maxusers": 20,
+        "loc": "GG52pi",
+        "country": "Palho\u00e7a, Brazil",
+        "device": "UberSDR 0.1.69",
+        "coverage": [
+            [
+                10000,
+                30000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "ubersdr.k1ra.us",
+        "lat": 38.74360383764401,
+        "lon": -77.80196131837948,
+        "comment": "K1RA - RX-888 + 80m EFHW, 160m Inv-L, LoG",
+        "url": "http://ubersdr.k1ra.us/",
+        "users": 5,
+        "maxusers": 30,
+        "loc": "FM18cr",
+        "country": "Warrenton, United States",
         "device": "UberSDR 0.1.69",
         "coverage": [
             [
@@ -282,100 +342,20 @@
     {
         "type": "latlon",
         "mode": "PhantomSDR",
-        "id": "websdr.heppen.be",
-        "lat": 51.106168955519955,
-        "lon": 5.189557106889448,
-        "comment": "HEPPEN - Wideband Websdr by Bas ON5HB and Marian ON3MS",
-        "url": "http://websdr.heppen.be/",
-        "users": 5,
-        "maxusers": 50,
-        "loc": "JO21oc",
-        "country": "Leopoldsburg, Belgium",
+        "id": "hb9ryz.tunnel.ubersdr.org",
+        "lat": 47.17273628595407,
+        "lon": 8.459641031509879,
+        "comment": "HB9RYZ - UberSDR Server 0-30 MHz at JN47FE  - RX888 - Active Dipole",
+        "url": "http://hb9ryz.tunnel.ubersdr.org/",
+        "users": 3,
+        "maxusers": 20,
+        "loc": "JN47fe",
+        "country": "Cham, Switzerland",
         "device": "UberSDR 0.1.69",
         "coverage": [
             [
                 10000,
                 30000000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "sdr.22dx.ru:8901",
-        "lat": 53.30089856565194,
-        "lon": 83.63841969939728,
-        "comment": "22dx.ru VertexSDR in Barnaul city, Altai region, Russia",
-        "url": "http://sdr.22dx.ru:8901/",
-        "users": 5,
-        "maxusers": 100,
-        "loc": "NO13TH",
-        "country": "Barnaul, Russia",
-        "device": "22DX-Server 22DX-Server",
-        "coverage": [
-            [
-                6990000,
-                7374000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "sdr.22dx.ru:8901",
-        "lat": 53.328988593881135,
-        "lon": 83.61739765011063,
-        "comment": "22dx.ru VertexSDR in Barnaul city, Altai region, Russia",
-        "url": "http://sdr.22dx.ru:8901/",
-        "users": 5,
-        "maxusers": 100,
-        "loc": "NO13TH",
-        "country": "Barnaul, Russia",
-        "device": "22DX-Server 22DX-Server",
-        "coverage": [
-            [
-                3066000,
-                3834000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "home.k1htv.us",
-        "lat": 38.631897268635086,
-        "lon": -77.96190485999847,
-        "comment": "K1HTV-4 - RX-888 + Beams, Longwire, Beverages, LoG",
-        "url": "http://home.k1htv.us/",
-        "users": 4,
-        "maxusers": 20,
-        "loc": "FM18ap",
-        "country": "Culpeper County, United States",
-        "device": "UberSDR 0.1.69",
-        "coverage": [
-            [
-                10000,
-                30000000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "m9psy.tunnel.ubersdr.org",
-        "lat": 56.02425349050126,
-        "lon": -3.379509040970474,
-        "comment": "M9PSY - RX888 with end-fed long wire (GPSDO)",
-        "url": "http://m9psy.tunnel.ubersdr.org/",
-        "users": 4,
-        "maxusers": 20,
-        "loc": "IO86ha",
-        "country": "Rosyth, United Kingdom",
-        "device": "UberSDR 0.1.69",
-        "coverage": [
-            [
-                10000,
-                60000000
             ]
         ]
     },
@@ -387,11 +367,11 @@
         "lon": 16.307546120393685,
         "comment": "9A7AOF Croatia",
         "url": "http://9a7aof.ddns.net/",
-        "users": 4,
+        "users": 3,
         "maxusers": 100,
         "loc": "JN86da",
         "country": "Mirkovec Brezni\u010dki, Croatia",
-        "device": "PhantomSDR+ v.6.0.0",
+        "device": "PhantomSDR+ v.6.1.0",
         "coverage": [
             [
                 0,
@@ -402,15 +382,55 @@
     {
         "type": "latlon",
         "mode": "PhantomSDR",
-        "id": "hb9ryz.tunnel.ubersdr.org",
-        "lat": 47.17273628595407,
-        "lon": 8.459641031509879,
-        "comment": "HB9RYZ - UberSDR Server 0-30 MHz at JN47FE  - RX888 - Active Dipole",
-        "url": "http://hb9ryz.tunnel.ubersdr.org/",
-        "users": 4,
+        "id": "hamradio.sv2yj.live:9002",
+        "lat": 40.59966372930496,
+        "lon": 22.467398107881287,
+        "comment": "SV2YJ Alexandria GR",
+        "url": "http://hamradio.sv2yj.live:9002/",
+        "users": 3,
         "maxusers": 20,
-        "loc": "JN47fe",
-        "country": "Cham, Switzerland",
+        "loc": "KN10FO",
+        "country": "Alexandreia, Greece",
+        "device": "PhantomSDR+ v.4.2.0",
+        "coverage": [
+            [
+                0,
+                16000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "sdr.22dx.ru:8901",
+        "lat": 53.29326661326009,
+        "lon": 83.61051461051346,
+        "comment": "22dx.ru VertexSDR in Barnaul city, Altai region, Russia",
+        "url": "http://sdr.22dx.ru:8901/",
+        "users": 3,
+        "maxusers": 100,
+        "loc": "NO13TH",
+        "country": "Barnaul, Russia",
+        "device": "22DX-Server 22DX-Server",
+        "coverage": [
+            [
+                143976000,
+                146024000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "vu2cpl.tunnel.ubersdr.org",
+        "lat": 13.16883974212253,
+        "lon": 77.61299389639125,
+        "comment": "VU2CPL - SDR with Active Loop",
+        "url": "http://vu2cpl.tunnel.ubersdr.org/",
+        "users": 3,
+        "maxusers": 20,
+        "loc": "MK83te",
+        "country": "Tarabanahalli, India",
         "device": "UberSDR 0.1.69",
         "coverage": [
             [
@@ -442,26 +462,6 @@
     {
         "type": "latlon",
         "mode": "PhantomSDR",
-        "id": "ubersdr.jl1edu.freeddns.org",
-        "lat": 35.538720263981084,
-        "lon": 139.6401488517586,
-        "comment": "JL1EDU - RX-888 mk II with HFDYLoop LZ1AQ clone active loop antenna. Tinker and improve!",
-        "url": "http://ubersdr.jl1edu.freeddns.org/",
-        "users": 3,
-        "maxusers": 10,
-        "loc": "PM95tm",
-        "country": "Yokohama, Japan",
-        "device": "UberSDR 0.1.69",
-        "coverage": [
-            [
-                10000,
-                30000000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
         "id": "vu24dx.tunnel.ubersdr.org",
         "lat": 11.30395037003128,
         "lon": 75.69152185854888,
@@ -482,12 +482,152 @@
     {
         "type": "latlon",
         "mode": "PhantomSDR",
+        "id": "oe3gbb-1.tunnel.ubersdr.org",
+        "lat": 47.6884622339208,
+        "lon": 16.03694399938964,
+        "comment": "OE3GBB-1 - RX-888 with 100m TEFVA with apex in 24m",
+        "url": "http://oe3gbb-1.tunnel.ubersdr.org/",
+        "users": 2,
+        "maxusers": 20,
+        "loc": "JN87aq",
+        "country": "Grafenbach-St. Valentin, Austria",
+        "device": "UberSDR 0.1.69",
+        "coverage": [
+            [
+                10000,
+                30000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "sardinia-sdr.ddns.net",
+        "lat": 40.829940756847485,
+        "lon": 8.944161058976118,
+        "comment": "IS0-HB3XDC - WebSDR Sardinia - Perfugas",
+        "url": "http://sardinia-sdr.ddns.net/",
+        "users": 2,
+        "maxusers": 30,
+        "loc": "JN40lt",
+        "country": "P\u00e8ifugas/Perfugas, Italy",
+        "device": "UberSDR 0.1.69",
+        "coverage": [
+            [
+                10000,
+                30000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "n9wtg.tunnel.ubersdr.org",
+        "lat": 27.485195506218048,
+        "lon": -82.6369798580911,
+        "comment": "N9WTG - SDR with Active Loop",
+        "url": "http://n9wtg.tunnel.ubersdr.org/",
+        "users": 2,
+        "maxusers": 20,
+        "loc": "EL87ql",
+        "country": "Bradenton, United States",
+        "device": "UberSDR 0.1.69",
+        "coverage": [
+            [
+                10000,
+                30000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "wt8p.tunnel.ubersdr.org",
+        "lat": 47.55110852979324,
+        "lon": -122.04156687266345,
+        "comment": "WT8P - WT8PSDR",
+        "url": "http://wt8p.tunnel.ubersdr.org/",
+        "users": 2,
+        "maxusers": 20,
+        "loc": "CN87xn",
+        "country": "Sammamish, United States",
+        "device": "UberSDR 0.1.69",
+        "coverage": [
+            [
+                10000,
+                30000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "m9psy.tunnel.ubersdr.org",
+        "lat": 56.02425349050126,
+        "lon": -3.379509040970474,
+        "comment": "M9PSY - RX888 with end-fed long wire (GPSDO)",
+        "url": "http://m9psy.tunnel.ubersdr.org/",
+        "users": 2,
+        "maxusers": 20,
+        "loc": "IO86ha",
+        "country": "Rosyth, United Kingdom",
+        "device": "UberSDR 0.1.69",
+        "coverage": [
+            [
+                10000,
+                60000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "na5b.com:8080",
+        "lat": 38.78341317616541,
+        "lon": -77.20366071564813,
+        "comment": "NA5B - NA5B SDR with Multiband Antenna",
+        "url": "http://na5b.com:8080/",
+        "users": 2,
+        "maxusers": 100,
+        "loc": "FM18js",
+        "country": "Springfield, United States",
+        "device": "UberSDR 0.1.69",
+        "coverage": [
+            [
+                10000,
+                30000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "sdr.22dx.ru:8901",
+        "lat": 53.328988593881135,
+        "lon": 83.61739765011063,
+        "comment": "22dx.ru VertexSDR in Barnaul city, Altai region, Russia",
+        "url": "http://sdr.22dx.ru:8901/",
+        "users": 2,
+        "maxusers": 100,
+        "loc": "NO13TH",
+        "country": "Barnaul, Russia",
+        "device": "22DX-Server 22DX-Server",
+        "coverage": [
+            [
+                3066000,
+                3834000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
         "id": "oe2xzr.tunnel.ubersdr.org",
         "lat": 47.79533207446403,
         "lon": 13.1358213931487,
         "comment": "OE2XZR - UberSDR 0-30 MHz Gaisberg",
         "url": "http://oe2xzr.tunnel.ubersdr.org/",
-        "users": 3,
+        "users": 1,
         "maxusers": 100,
         "loc": "JN67nt",
         "country": "Winkl, Austria",
@@ -502,16 +642,16 @@
     {
         "type": "latlon",
         "mode": "PhantomSDR",
-        "id": "hf.sp9ipz.pl",
-        "lat": 50.22679938200962,
-        "lon": 19.38367536430915,
-        "comment": "SP9IPZ Jaworzno Poland",
-        "url": "http://hf.sp9ipz.pl/",
-        "users": 2,
+        "id": "hfsdr.gr",
+        "lat": 40.01214026855879,
+        "lon": 20.461018616006715,
+        "comment": ".: [RX888] HF WebSDR in Pogoniani, Ioaninna Greece :.",
+        "url": "http://hfsdr.gr/",
+        "users": 1,
         "maxusers": 100,
-        "loc": "JO90qf",
-        "country": "Jaworzno, Poland",
-        "device": "PhantomSDR+ v.6.0.0",
+        "loc": "KN00FA",
+        "country": "\u039c\u03b5\u03c1\u03cc\u03c0\u03b7, Greece",
+        "device": "PhantomSDR+ v.6.1.0",
         "coverage": [
             [
                 0,
@@ -522,19 +662,39 @@
     {
         "type": "latlon",
         "mode": "PhantomSDR",
-        "id": "ubersdr.k3gmq.com",
-        "lat": 40.297421950103,
-        "lon": -75.04246471351185,
-        "comment": "K3GMQ - Northeast Corridor HF SDR",
-        "url": "http://ubersdr.k3gmq.com/",
-        "users": 2,
-        "maxusers": 100,
-        "loc": "FN20lh",
-        "country": "Buckingham Township, United States",
-        "device": "UberSDR 0.1.69",
+        "id": "reading-ubersdr.m0lte.uk",
+        "lat": 51.49346650644694,
+        "lon": -0.9689349965667201,
+        "comment": "M0LTE - SDR with Active Loop",
+        "url": "http://reading-ubersdr.m0lte.uk/",
+        "users": 1,
+        "maxusers": 20,
+        "loc": "IO91ml",
+        "country": "Reading, United Kingdom",
+        "device": "UberSDR 0.1.68",
         "coverage": [
             [
                 10000,
+                30000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "novasdr.iw9gdc.it",
+        "lat": 38.13987529564355,
+        "lon": 15.55966468299382,
+        "comment": "IW9GDC - Messina, IT (RX888 MK2)",
+        "url": "http://novasdr.iw9gdc.it/",
+        "users": 1,
+        "maxusers": 100,
+        "loc": "JM78SD",
+        "country": "Messina, Italy",
+        "device": "NovaSDR 0.3.7",
+        "coverage": [
+            [
+                0,
                 30000000
             ]
         ]
@@ -547,7 +707,7 @@
         "lon": -2.630396505683986,
         "comment": "WESSEX - Terminated delta loop",
         "url": "http://wessex.zapto.org/",
-        "users": 2,
+        "users": 1,
         "maxusers": 20,
         "loc": "IO80qr",
         "country": "Litton Cheney, United Kingdom",
@@ -562,15 +722,15 @@
     {
         "type": "latlon",
         "mode": "PhantomSDR",
-        "id": "airsdr.tunnel.ubersdr.org",
-        "lat": 45.810989662012666,
-        "lon": 9.471999618524451,
-        "comment": "AIRSDR - AIR - Associazione Italiana Radioascolto - Public SDR",
-        "url": "http://airsdr.tunnel.ubersdr.org/",
-        "users": 2,
-        "maxusers": 50,
-        "loc": "JN45rt",
-        "country": "Calolziocorte, Italy",
+        "id": "on6ure-btl.tunnel.ubersdr.org",
+        "lat": 51.154957923247125,
+        "lon": 2.791987411306935,
+        "comment": "ON6URE-BTL - SDR with Active TerraBooster antenna RF.Guru",
+        "url": "http://on6ure-btl.tunnel.ubersdr.org/",
+        "users": 1,
+        "maxusers": 60,
+        "loc": "JO11jd",
+        "country": "Nieuwpoort, Belgium",
         "device": "UberSDR 0.1.69",
         "coverage": [
             [
@@ -582,55 +742,15 @@
     {
         "type": "latlon",
         "mode": "PhantomSDR",
-        "id": "va3rom.tunnel.ubersdr.org",
-        "lat": 48.430240672922864,
-        "lon": -89.22081918059052,
-        "comment": "VA3ROM - RX-888 MKII + GPSDO + Vertical",
-        "url": "http://va3rom.tunnel.ubersdr.org/",
-        "users": 2,
-        "maxusers": 20,
-        "loc": "EN58jk",
-        "country": "Thunder Bay, Canada",
-        "device": "UberSDR 0.1.69",
-        "coverage": [
-            [
-                10000,
-                30000000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "pu5asf.tunnel.ubersdr.org",
-        "lat": -27.65199217975128,
-        "lon": -48.70769214923324,
-        "comment": "PU5ASF - RX888MK2",
-        "url": "http://pu5asf.tunnel.ubersdr.org/",
-        "users": 2,
-        "maxusers": 20,
-        "loc": "GG52pi",
-        "country": "Palho\u00e7a, Brazil",
-        "device": "UberSDR 0.1.69",
-        "coverage": [
-            [
-                10000,
-                30000000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "vu2cpl.tunnel.ubersdr.org",
-        "lat": 13.16883974212253,
-        "lon": 77.61299389639125,
-        "comment": "VU2CPL - SDR with Active Loop",
-        "url": "http://vu2cpl.tunnel.ubersdr.org/",
+        "id": "sdr.meucorp.net",
+        "lat": 48.26899767299916,
+        "lon": -3.540941252765698,
+        "comment": "P0HER - Le WebSDR du Poher (HF)",
+        "url": "http://sdr.meucorp.net/",
         "users": 1,
         "maxusers": 20,
-        "loc": "MK83te",
-        "country": "Tarabanahalli, India",
+        "loc": "IN88fg",
+        "country": "Carhaix-Plouguer, France",
         "device": "UberSDR 0.1.69",
         "coverage": [
             [
@@ -642,15 +762,35 @@
     {
         "type": "latlon",
         "mode": "PhantomSDR",
-        "id": "gi3jmc.tunnel.ubersdr.org",
-        "lat": 55.06801430533303,
-        "lon": -6.540762417029069,
-        "comment": "GI3JMC - RX-888 with 9:1 random wire",
-        "url": "http://gi3jmc.tunnel.ubersdr.org/",
+        "id": "stuey3d.tunnel.ubersdr.org",
+        "lat": 52.31589879453727,
+        "lon": -0.8863456931410698,
+        "comment": "STUEY3D - MLA30+ (2.8m Quad Loop/Garden/Facing NW/SE)",
+        "url": "http://stuey3d.tunnel.ubersdr.org/",
         "users": 1,
         "maxusers": 20,
-        "loc": "IO65rb",
-        "country": "Balnamore, United Kingdom",
+        "loc": "IO92nh",
+        "country": "Pitsford, United Kingdom",
+        "device": "UberSDR 0.1.69",
+        "coverage": [
+            [
+                10000,
+                30000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "kb5avy.tunnel.ubersdr.org",
+        "lat": 30.021135767147324,
+        "lon": -90.11588456549936,
+        "comment": "KB5AVY -  NEW ORLEANS LINKED REPEATER SYSTEM AND ALL-BAND RECEIVER AT THE FOOT OF LAKE PONTCHARTRAIN ",
+        "url": "http://kb5avy.tunnel.ubersdr.org/",
+        "users": 1,
+        "maxusers": 20,
+        "loc": "EM40wa",
+        "country": "Metairie, United States",
         "device": "UberSDR 0.1.69",
         "coverage": [
             [
@@ -682,16 +822,16 @@
     {
         "type": "latlon",
         "mode": "PhantomSDR",
-        "id": "novasdr.iw9gdc.it",
-        "lat": 38.13987529564355,
-        "lon": 15.55966468299382,
-        "comment": "IW9GDC - Messina, IT (RX888 MK2)",
-        "url": "http://novasdr.iw9gdc.it/",
+        "id": "hf.sp9ipz.pl",
+        "lat": 50.22679938200962,
+        "lon": 19.38367536430915,
+        "comment": "SP9IPZ Jaworzno Poland",
+        "url": "http://hf.sp9ipz.pl/",
         "users": 1,
         "maxusers": 100,
-        "loc": "JM78SD",
-        "country": "Messina, Italy",
-        "device": "NovaSDR 0.3.7",
+        "loc": "JO90qf",
+        "country": "Jaworzno, Poland",
+        "device": "PhantomSDR+ v.6.1.0",
         "coverage": [
             [
                 0,
@@ -702,115 +842,15 @@
     {
         "type": "latlon",
         "mode": "PhantomSDR",
-        "id": "sdr.22dx.ru:8901",
-        "lat": 53.32952204928664,
-        "lon": 83.6291971465629,
-        "comment": "22dx.ru VertexSDR in Barnaul city, Altai region, Russia",
-        "url": "http://sdr.22dx.ru:8901/",
-        "users": 1,
-        "maxusers": 100,
-        "loc": "NO13TH",
-        "country": "Barnaul, Russia",
-        "device": "22DX-Server 22DX-Server",
-        "coverage": [
-            [
-                432976000,
-                435024000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "sdr.22dx.ru:8901",
-        "lat": 53.3102932402533,
-        "lon": 83.62469451438163,
-        "comment": "22dx.ru VertexSDR in Barnaul city, Altai region, Russia",
-        "url": "http://sdr.22dx.ru:8901/",
-        "users": 1,
-        "maxusers": 100,
-        "loc": "NO13TH",
-        "country": "Barnaul, Russia",
-        "device": "22DX-Server 22DX-Server",
-        "coverage": [
-            [
-                26976000,
-                29024000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "hfsdr.gr",
-        "lat": 40.01214026855879,
-        "lon": 20.461018616006715,
-        "comment": ".: [RX888] HF WebSDR in Pogoniani, Ioaninna Greece :.",
-        "url": "http://hfsdr.gr/",
-        "users": 1,
-        "maxusers": 100,
-        "loc": "KN00FA",
-        "country": "\u039c\u03b5\u03c1\u03cc\u03c0\u03b7, Greece",
-        "device": "PhantomSDR+ v.6.0.0",
-        "coverage": [
-            [
-                0,
-                30000000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "orsat.ddns.net:443",
-        "lat": 43.716745517662325,
-        "lon": -1.0353521782253758,
-        "comment": "ORSAT CHRISTUS LAKE",
-        "url": "http://orsat.ddns.net:443/",
-        "users": 1,
-        "maxusers": 100,
-        "loc": "IN93LR",
-        "country": "Saint-Paul-l\u00e8s-Dax, France",
-        "device": "PhantomSDR+ v.5.1.0",
-        "coverage": [
-            [
-                0,
-                30000000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "n2epe.tunnel.ubersdr.org",
-        "lat": 43.043040169375146,
-        "lon": -77.55024559395741,
-        "comment": "N2EPE - RX888 - Horizontal Loop",
-        "url": "http://n2epe.tunnel.ubersdr.org/",
-        "users": 1,
-        "maxusers": 10,
-        "loc": "FN13fb",
-        "country": "Town of Pittsford, United States",
-        "device": "UberSDR 0.1.69",
-        "coverage": [
-            [
-                10000,
-                30000000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "wt8p.tunnel.ubersdr.org",
-        "lat": 47.55110852979324,
-        "lon": -122.04156687266345,
-        "comment": "WT8P - WT8PSDR",
-        "url": "http://wt8p.tunnel.ubersdr.org/",
+        "id": "home.k1htv.us",
+        "lat": 38.631897268635086,
+        "lon": -77.96190485999847,
+        "comment": "K1HTV-4 - RX-888 + Beams, Longwire, Beverages, LoG",
+        "url": "http://home.k1htv.us/",
         "users": 1,
         "maxusers": 20,
-        "loc": "CN87xn",
-        "country": "Sammamish, United States",
+        "loc": "FM18ap",
+        "country": "Culpeper County, United States",
         "device": "UberSDR 0.1.69",
         "coverage": [
             [
@@ -822,55 +862,15 @@
     {
         "type": "latlon",
         "mode": "PhantomSDR",
-        "id": "dig647.tunnel.ubersdr.org",
-        "lat": 51.20189383535515,
-        "lon": 6.467881513694973,
-        "comment": "DIG647 - SDR with Active Loop",
-        "url": "http://dig647.tunnel.ubersdr.org/",
-        "users": 1,
-        "maxusers": 20,
-        "loc": "JO31fe",
-        "country": "M\u00f6nchengladbach, Germany",
-        "device": "UberSDR 0.1.69",
-        "coverage": [
-            [
-                10000,
-                30000000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "sdr.22dx.ru:8901",
-        "lat": 53.30027965972381,
-        "lon": 83.64001579308766,
-        "comment": "22dx.ru VertexSDR in Barnaul city, Altai region, Russia",
-        "url": "http://sdr.22dx.ru:8901/",
+        "id": "ubersdr.k3gmq.com",
+        "lat": 40.297421950103,
+        "lon": -75.04246471351185,
+        "comment": "K3GMQ - Northeast Corridor HF SDR",
+        "url": "http://ubersdr.k3gmq.com/",
         "users": 1,
         "maxusers": 100,
-        "loc": "NO13TH",
-        "country": "Barnaul, Russia",
-        "device": "22DX-Server 22DX-Server",
-        "coverage": [
-            [
-                13983000,
-                14367000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "k1yw.tunnel.ubersdr.org",
-        "lat": 42.411561417563135,
-        "lon": -71.6951754787518,
-        "comment": "K1YW - RX-888 MK2",
-        "url": "http://k1yw.tunnel.ubersdr.org/",
-        "users": 1,
-        "maxusers": 30,
-        "loc": "FN42dj",
-        "country": "Clinton, United States",
+        "loc": "FN20lh",
+        "country": "Buckingham Township, United States",
         "device": "UberSDR 0.1.69",
         "coverage": [
             [
@@ -882,15 +882,15 @@
     {
         "type": "latlon",
         "mode": "PhantomSDR",
-        "id": "n9wtg.tunnel.ubersdr.org",
-        "lat": 27.485195506218048,
-        "lon": -82.6369798580911,
-        "comment": "N9WTG - SDR with Active Loop",
-        "url": "http://n9wtg.tunnel.ubersdr.org/",
+        "id": "s55hh.tunnel.ubersdr.org",
+        "lat": 46.613821049820714,
+        "lon": 16.113285648889907,
+        "comment": "S55HH - RX-888 & OCFD Antenna",
+        "url": "http://s55hh.tunnel.ubersdr.org/",
         "users": 1,
-        "maxusers": 20,
-        "loc": "EL87ql",
-        "country": "Bradenton, United States",
+        "maxusers": 50,
+        "loc": "JN86bo",
+        "country": "Mali Bakovci, Slovenia",
         "device": "UberSDR 0.1.69",
         "coverage": [
             [
@@ -922,15 +922,55 @@
     {
         "type": "latlon",
         "mode": "PhantomSDR",
-        "id": "sardinia-sdr.ddns.net",
-        "lat": 40.829940756847485,
-        "lon": 8.944161058976118,
-        "comment": "IS0-HB3XDC - WebSDR Sardinia - Perfugas",
-        "url": "http://sardinia-sdr.ddns.net/",
+        "id": "mellesdr.rqhk191saz25euus.myfritz.net",
+        "lat": 52.20325921263447,
+        "lon": 13.454324177920194,
+        "comment": "MelleSDR, Germany --> Brandenburg --> Mellensee",
+        "url": "http://mellesdr.rqhk191saz25euus.myfritz.net/",
         "users": 1,
-        "maxusers": 30,
-        "loc": "JN40lt",
-        "country": "P\u00e8ifugas/Perfugas, Italy",
+        "maxusers": 100,
+        "loc": "JO62RE",
+        "country": "",
+        "device": "PhantomSDR+ v.3.3.3",
+        "coverage": [
+            [
+                0,
+                32000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "dig647.tunnel.ubersdr.org",
+        "lat": 51.20189383535515,
+        "lon": 6.467881513694973,
+        "comment": "DIG647 - SDR with Active Loop",
+        "url": "http://dig647.tunnel.ubersdr.org/",
+        "users": 1,
+        "maxusers": 20,
+        "loc": "JO31fe",
+        "country": "M\u00f6nchengladbach, Germany",
+        "device": "UberSDR 0.1.69",
+        "coverage": [
+            [
+                10000,
+                30000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "ve2sus.tunnel.ubersdr.org",
+        "lat": 45.47392214084078,
+        "lon": -73.69417692835889,
+        "comment": "VE2SUS - Chromatel/VE2SUS Listening Station uber.ve2sus.com",
+        "url": "http://ve2sus.tunnel.ubersdr.org/",
+        "users": 1,
+        "maxusers": 5,
+        "loc": "FN35dl",
+        "country": "Montreal, Canada",
         "device": "UberSDR 0.1.69",
         "coverage": [
             [
@@ -962,95 +1002,75 @@
     {
         "type": "latlon",
         "mode": "PhantomSDR",
-        "id": "mellesdr.rqhk191saz25euus.myfritz.net",
-        "lat": 52.20325921263447,
-        "lon": 13.454324177920194,
-        "comment": "MelleSDR, Germany --> Brandenburg --> Mellensee",
-        "url": "http://mellesdr.rqhk191saz25euus.myfritz.net/",
-        "users": 1,
-        "maxusers": 100,
-        "loc": "JO62RE",
-        "country": "",
-        "device": "PhantomSDR+ v.3.3.3",
-        "coverage": [
-            [
-                0,
-                32000000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "7l4iou.tunnel.ubersdr.org",
-        "lat": 35.71373460746167,
-        "lon": 139.8895397116045,
-        "comment": "7L4IOU - RX888 with UHV10 vertical",
-        "url": "http://7l4iou.tunnel.ubersdr.org/",
-        "users": 1,
-        "maxusers": 20,
-        "loc": "PM95wr",
-        "country": "Edogawa, Japan",
-        "device": "UberSDR 0.1.69",
-        "coverage": [
-            [
-                10000,
-                30000000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "websdr-jn59nk.ddnss.org:8901",
-        "lat": 49.44104833295186,
-        "lon": 11.113946059357595,
-        "comment": "\"Frankonia/Nuernberg/Glockenhof WebSDR,LF/MF/160/120/90/80/75/60/49/40/41 Experimental_test:31/3022/20/17/16/15/13/12/11/10/6/4/2m_and_70cm\"",
-        "url": "http://websdr-jn59nk.ddnss.org:8901/",
-        "users": 1,
-        "maxusers": 100,
-        "loc": "JN59nk",
-        "country": "Nuremberg, Germany",
-        "device": "VertexSDR 20261126134644-64",
-        "coverage": [
-            [
-                5848000,
-                7896000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "s55hh.tunnel.ubersdr.org",
-        "lat": 46.613821049820714,
-        "lon": 16.113285648889907,
-        "comment": "S55HH - RX-888 & OCFD Antenna",
-        "url": "http://s55hh.tunnel.ubersdr.org/",
-        "users": 1,
-        "maxusers": 50,
-        "loc": "JN86bo",
-        "country": "Mali Bakovci, Slovenia",
-        "device": "UberSDR 0.1.69",
-        "coverage": [
-            [
-                10000,
-                30000000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "dk0kk.tunnel.ubersdr.org",
-        "lat": 50.82855157549401,
-        "lon": 6.61675188830396,
-        "comment": "DK0KK - /mobil",
-        "url": "http://dk0kk.tunnel.ubersdr.org/",
-        "users": 1,
+        "id": "ubersdr.febo.com",
+        "lat": 39.71614309147784,
+        "lon": -84.19277859159227,
+        "comment": "N8UR - RX888 with 80M EFHW",
+        "url": "http://ubersdr.febo.com/",
+        "users": 0,
         "maxusers": 10,
-        "loc": "JO30ht",
-        "country": "Hochkirchen, Germany",
+        "loc": "EM79vr",
+        "country": "Dayton, United States",
+        "device": "UberSDR 0.1.69",
+        "coverage": [
+            [
+                10000,
+                30000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "m9twm-1.tunnel.ubersdr.org",
+        "lat": 53.39236617837797,
+        "lon": -1.5365161364156559,
+        "comment": "M9TWM-1 - Loxley on the Air",
+        "url": "http://m9twm-1.tunnel.ubersdr.org/",
+        "users": 0,
+        "maxusers": 20,
+        "loc": "IO93fj",
+        "country": "Sheffield, United Kingdom",
+        "device": "UberSDR 0.1.69",
+        "coverage": [
+            [
+                10000,
+                30000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "n2epe.tunnel.ubersdr.org",
+        "lat": 43.043040169375146,
+        "lon": -77.55024559395741,
+        "comment": "N2EPE - RX888 - Horizontal Loop",
+        "url": "http://n2epe.tunnel.ubersdr.org/",
+        "users": 0,
+        "maxusers": 10,
+        "loc": "FN13fb",
+        "country": "Town of Pittsford, United States",
+        "device": "UberSDR 0.1.69",
+        "coverage": [
+            [
+                10000,
+                30000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "k1jfj.tunnel.ubersdr.org",
+        "lat": 38.30336503395132,
+        "lon": -79.64198664835584,
+        "comment": "K1JFJ - National Radio Quiet Zone SDR. 95 Xeon cores. 385GB RAM.",
+        "url": "http://k1jfj.tunnel.ubersdr.org/",
+        "users": 0,
+        "maxusers": 60,
+        "loc": "FM08eh",
+        "country": "Monterey, United States",
         "device": "UberSDR 0.1.69",
         "coverage": [
             [
@@ -1067,7 +1087,7 @@
         "lon": 25.70893545433738,
         "comment": "SV2AMK Makri Alexandroupolis Euros Greece",
         "url": "http://makrisv2amk.ddns.net:9001/",
-        "users": 1,
+        "users": 0,
         "maxusers": 100,
         "loc": "KN20uu",
         "country": "Dikella, Greece",
@@ -1082,139 +1102,39 @@
     {
         "type": "latlon",
         "mode": "PhantomSDR",
-        "id": "kb5avy.tunnel.ubersdr.org",
-        "lat": 30.021135767147324,
-        "lon": -90.11588456549936,
-        "comment": "KB5AVY -  NEW ORLEANS LINKED REPEATER SYSTEM AND ALL-BAND RECEIVER AT THE FOOT OF LAKE PONTCHARTRAIN ",
-        "url": "http://kb5avy.tunnel.ubersdr.org/",
-        "users": 1,
-        "maxusers": 20,
-        "loc": "EM40wa",
-        "country": "Metairie, United States",
-        "device": "UberSDR 0.1.69",
-        "coverage": [
-            [
-                10000,
-                30000000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "oe3gbb-1.tunnel.ubersdr.org",
-        "lat": 47.6884622339208,
-        "lon": 16.03694399938964,
-        "comment": "OE3GBB-1 - RX-888 with 100m TEFVA with apex in 24m",
-        "url": "http://oe3gbb-1.tunnel.ubersdr.org/",
-        "users": 1,
-        "maxusers": 20,
-        "loc": "JN87aq",
-        "country": "Grafenbach-St. Valentin, Austria",
-        "device": "UberSDR 0.1.69",
-        "coverage": [
-            [
-                10000,
-                30000000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "reading-ubersdr.m0lte.uk",
-        "lat": 51.49346650644694,
-        "lon": -0.9689349965667201,
-        "comment": "M0LTE - SDR with Active Loop",
-        "url": "http://reading-ubersdr.m0lte.uk/",
-        "users": 1,
-        "maxusers": 20,
-        "loc": "IO91ml",
-        "country": "Reading, United Kingdom",
-        "device": "UberSDR 0.1.68",
-        "coverage": [
-            [
-                10000,
-                30000000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "itajai.sdr.net.br:8083",
-        "lat": -26.921552185854885,
-        "lon": -48.777529182879384,
-        "comment": "SDR Itajai VHF",
-        "url": "http://itajai.sdr.net.br:8083/",
+        "id": "sdr.22dx.ru:8901",
+        "lat": 53.30089856565194,
+        "lon": 83.63841969939728,
+        "comment": "22dx.ru VertexSDR in Barnaul city, Altai region, Russia",
+        "url": "http://sdr.22dx.ru:8901/",
         "users": 0,
-        "maxusers": 30,
-        "loc": "GG53ob",
-        "country": "Ilhota, Brazil",
-        "device": "WebSDR",
+        "maxusers": 100,
+        "loc": "NO13TH",
+        "country": "Barnaul, Russia",
+        "device": "22DX-Server 22DX-Server",
         "coverage": [
             [
-                144000000,
-                148000000
+                6990000,
+                7374000
             ]
         ]
     },
     {
         "type": "latlon",
         "mode": "PhantomSDR",
-        "id": "ubersdr.k1ra.us",
-        "lat": 38.74360383764401,
-        "lon": -77.80196131837948,
-        "comment": "K1RA - RX-888 + 80m EFHW, 160m Inv-L, LoG",
-        "url": "http://ubersdr.k1ra.us/",
+        "id": "orsat.ddns.net:443",
+        "lat": 43.716745517662325,
+        "lon": -1.0353521782253758,
+        "comment": "ORSAT CHRISTUS LAKE",
+        "url": "http://orsat.ddns.net:443/",
         "users": 0,
-        "maxusers": 30,
-        "loc": "FM18cr",
-        "country": "Warrenton, United States",
-        "device": "UberSDR 0.1.69",
+        "maxusers": 100,
+        "loc": "IN93LR",
+        "country": "Saint-Paul-l\u00e8s-Dax, France",
+        "device": "PhantomSDR+ v.5.1.0",
         "coverage": [
             [
-                10000,
-                30000000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "hb3xdc.tunnel.ubersdr.org",
-        "lat": 47.06507297627222,
-        "lon": 8.300075913633936,
-        "comment": "HB3XDC - WebSDR Maihof-Rotsee - Luzern",
-        "url": "http://hb3xdc.tunnel.ubersdr.org/",
-        "users": 0,
-        "maxusers": 20,
-        "loc": "JN47db",
-        "country": "Lucerne, Switzerland",
-        "device": "UberSDR 0.1.69",
-        "coverage": [
-            [
-                10000,
-                30000000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "sdr.meucorp.net",
-        "lat": 48.26899767299916,
-        "lon": -3.540941252765698,
-        "comment": "P0HER - Le WebSDR du Poher (HF)",
-        "url": "http://sdr.meucorp.net/",
-        "users": 0,
-        "maxusers": 20,
-        "loc": "IN88fg",
-        "country": "Carhaix-Plouguer, France",
-        "device": "UberSDR 0.1.69",
-        "coverage": [
-            [
-                10000,
+                0,
                 30000000
             ]
         ]
@@ -1242,100 +1162,20 @@
     {
         "type": "latlon",
         "mode": "PhantomSDR",
-        "id": "websdr-jn59nk.ddnss.org:8901",
-        "lat": 49.435465362020295,
-        "lon": 11.121831921873808,
-        "comment": "\"Frankonia/Nuernberg/Glockenhof WebSDR,LF/MF/160/120/90/80/75/60/49/40/41 Experimental_test:31/3022/20/17/16/15/13/12/11/10/6/4/2m_and_70cm\"",
-        "url": "http://websdr-jn59nk.ddnss.org:8901/",
-        "users": 0,
-        "maxusers": 100,
-        "loc": "JN59nk",
-        "country": "Nuremberg, Germany",
-        "device": "VertexSDR 20261126134644-64",
-        "coverage": [
-            [
-                1752000,
-                3800000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "ea1fjg.tunnel.ubersdr.org",
-        "lat": 43.30792870222019,
-        "lon": -8.30199427786679,
-        "comment": "EA1FJG - SDR with Active Loop",
-        "url": "http://ea1fjg.tunnel.ubersdr.org/",
-        "users": 0,
-        "maxusers": 20,
-        "loc": "IN53uh",
-        "country": "Cambre, Spain",
-        "device": "UberSDR 0.1.69",
-        "coverage": [
-            [
-                10000,
-                30000000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "radio-crep.tail4af5c4.ts.net",
-        "lat": 20.136648317692835,
-        "lon": -98.72498306248569,
-        "comment": "Radio CREP SDR | 0-2.100 MHz / 6.925-7.485 MHz",
-        "url": "http://radio-crep.tail4af5c4.ts.net/",
+        "id": "crapoca.websdr.com.br:8901",
+        "lat": -21.782642900740065,
+        "lon": -46.54113839932861,
+        "comment": "SDR Po\u00e7os de Caldas, Multiband 80,40,10",
+        "url": "http://crapoca.websdr.com.br:8901/",
         "users": 0,
         "maxusers": 50,
-        "loc": "EL00PD",
-        "country": "Camelia (Barrio la Camelia), Mexico",
-        "device": "NovaSDR 0.3.7",
+        "loc": "GG68rf",
+        "country": "Po\u00e7os de Caldas, Brazil",
+        "device": "WebSDR",
         "coverage": [
             [
-                1,
-                2100000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "caxias.sdr.net.br:8073",
-        "lat": -29.27140859845884,
-        "lon": -51.12678133821622,
-        "comment": "SDR Caxias do Sul",
-        "url": "http://caxias.sdr.net.br:8073/",
-        "users": 0,
-        "maxusers": 30,
-        "loc": "GG40kr",
-        "country": "Caxias do Sul, Brazil",
-        "device": "FernSDR",
-        "coverage": [
-            [
-                2499050,
-                8499050
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "sdr20.ddns.net:9000",
-        "lat": 38.07987056534676,
-        "lon": 23.78128107118334,
-        "comment": "GEORGE Iraklio, Athens GR",
-        "url": "http://sdr20.ddns.net:9000/",
-        "users": 0,
-        "maxusers": 100,
-        "loc": "KM18vb",
-        "country": "Municipal Unit of Pefki, Greece",
-        "device": "PhantomSDR+ v.6.0.0",
-        "coverage": [
-            [
-                0,
-                2399980
+                3500000,
+                29000000
             ]
         ]
     },
@@ -1362,19 +1202,39 @@
     {
         "type": "latlon",
         "mode": "PhantomSDR",
-        "id": "sdr.pf9z.com:9000",
-        "lat": 52.34081410696575,
-        "lon": 6.45875051499199,
-        "comment": "PF9Z SDR - Sallandse Heuvelrug Netherlands",
-        "url": "http://sdr.pf9z.com:9000/",
+        "id": "portolucena.sdr.net.br:9001",
+        "lat": -27.84759643701839,
+        "lon": -54.796128709849704,
+        "comment": "SDR Porto Lucena",
+        "url": "http://portolucena.sdr.net.br:9001/",
         "users": 0,
-        "maxusers": 100,
-        "loc": "JO32fi",
-        "country": "Nijverdal, Netherlands",
-        "device": "9Z SDR+ V.1.0",
+        "maxusers": 30,
+        "loc": "GG22od",
+        "country": "C\u00e2ndido God\u00f3i, Brazil",
+        "device": "WebSDR",
         "coverage": [
             [
-                0,
+                3200000,
+                29000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "va3rom.tunnel.ubersdr.org",
+        "lat": 48.430240672922864,
+        "lon": -89.22081918059052,
+        "comment": "VA3ROM - RX-888 MKII + GPSDO + Vertical",
+        "url": "http://va3rom.tunnel.ubersdr.org/",
+        "users": 0,
+        "maxusers": 20,
+        "loc": "EN58jk",
+        "country": "Thunder Bay, Canada",
+        "device": "UberSDR 0.1.69",
+        "coverage": [
+            [
+                10000,
                 30000000
             ]
         ]
@@ -1402,36 +1262,16 @@
     {
         "type": "latlon",
         "mode": "PhantomSDR",
-        "id": "f4vtq.tunnel.ubersdr.org",
-        "lat": 48.98139906157016,
-        "lon": 5.706169909208819,
-        "comment": "F4VTQ - SDR with Active Loop",
-        "url": "http://f4vtq.tunnel.ubersdr.org/",
-        "users": 0,
-        "maxusers": 2,
-        "loc": "JN28ux",
-        "country": "Vigneulles-l\u00e8s-Hattonch\u00e2tel, France",
-        "device": "UberSDR 0.1.69",
-        "coverage": [
-            [
-                10000,
-                30000000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "n7qxb.tunnel.ubersdr.org",
-        "lat": 40.67352182040131,
-        "lon": -111.81151529716944,
-        "comment": "N7QXB - N7QXB Salt Lake City Utah DN40",
-        "url": "http://n7qxb.tunnel.ubersdr.org/",
+        "id": "dl1eyr.tunnel.ubersdr.org",
+        "lat": 48.16256485084306,
+        "lon": 11.540451132982374,
+        "comment": "DL1EYR - SDR with Active Loop",
+        "url": "http://dl1eyr.tunnel.ubersdr.org/",
         "users": 0,
         "maxusers": 20,
-        "loc": "DN40cq",
-        "country": "Millcreek, United States",
-        "device": "UberSDR 0.1.69",
+        "loc": "JN58sd",
+        "country": "Munich, Germany",
+        "device": "UberSDR 0.1.68",
         "coverage": [
             [
                 10000,
@@ -1482,6 +1322,26 @@
     {
         "type": "latlon",
         "mode": "PhantomSDR",
+        "id": "sdr.pf9z.com:9000",
+        "lat": 52.34081410696575,
+        "lon": 6.45875051499199,
+        "comment": "PF9Z SDR - Sallandse Heuvelrug Netherlands",
+        "url": "http://sdr.pf9z.com:9000/",
+        "users": 0,
+        "maxusers": 100,
+        "loc": "JO32fi",
+        "country": "Nijverdal, Netherlands",
+        "device": "9Z SDR+ V.1.0",
+        "coverage": [
+            [
+                0,
+                30000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
         "id": "on6ure-tel.tunnel.ubersdr.org",
         "lat": 51.13703101396201,
         "lon": 2.7822423895628288,
@@ -1502,115 +1362,15 @@
     {
         "type": "latlon",
         "mode": "PhantomSDR",
-        "id": "ve6wz.tunnel.ubersdr.org",
-        "lat": 51.914586366063936,
-        "lon": -114.47097848477912,
-        "comment": "VE6WZ - 160m and MW remote station",
-        "url": "http://ve6wz.tunnel.ubersdr.org/",
-        "users": 0,
-        "maxusers": 2,
-        "loc": "DO21sv",
-        "country": "Mountain View County, Canada",
-        "device": "UberSDR 0.1.69",
-        "coverage": [
-            [
-                10000,
-                30000000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "meteo.ddns.net:9002",
-        "lat": 49.63494419012741,
-        "lon": 16.136779049362936,
-        "comment": "OK2CPV test: IQ sampler + SNDcard 192k",
-        "url": "http://meteo.ddns.net:9002/",
-        "users": 0,
-        "maxusers": 5,
-        "loc": "JN89BP",
-        "country": "Sn\u011b\u017en\u00e9, Czechia",
-        "device": "FernSDR",
-        "coverage": [
-            [
-                0,
-                192000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "websdr-jn59nk.ddnss.org:8901",
-        "lat": 49.43447352559701,
-        "lon": 11.144490959029525,
-        "comment": "\"Frankonia/Nuernberg/Glockenhof WebSDR,LF/MF/160/120/90/80/75/60/49/40/41 Experimental_test:31/3022/20/17/16/15/13/12/11/10/6/4/2m_and_70cm\"",
-        "url": "http://websdr-jn59nk.ddnss.org:8901/",
-        "users": 0,
-        "maxusers": 100,
-        "loc": "JN59nk",
-        "country": "Nuremberg, Germany",
-        "device": "VertexSDR 20261126134644-64",
-        "coverage": [
-            [
-                3800000,
-                5848000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "kd6foz.tunnel.ubersdr.org",
-        "lat": 35.52560177767605,
-        "lon": -121.04311657892728,
-        "comment": "KD6FOZ - RX888 in a shed",
-        "url": "http://kd6foz.tunnel.ubersdr.org/",
-        "users": 0,
-        "maxusers": 20,
-        "loc": "CM95lm",
-        "country": "Cambria, United States",
-        "device": "UberSDR 0.1.69",
-        "coverage": [
-            [
-                10000,
-                30000000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "portolucena.sdr.net.br:9001",
-        "lat": -27.84759643701839,
-        "lon": -54.796128709849704,
-        "comment": "SDR Porto Lucena",
-        "url": "http://portolucena.sdr.net.br:9001/",
+        "id": "k1yw.tunnel.ubersdr.org",
+        "lat": 42.411561417563135,
+        "lon": -71.6951754787518,
+        "comment": "K1YW - RX-888 MK2",
+        "url": "http://k1yw.tunnel.ubersdr.org/",
         "users": 0,
         "maxusers": 30,
-        "loc": "GG22od",
-        "country": "C\u00e2ndido God\u00f3i, Brazil",
-        "device": "WebSDR",
-        "coverage": [
-            [
-                3200000,
-                29000000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "rocksdr.tunnel.ubersdr.org",
-        "lat": 51.52285149156939,
-        "lon": -0.12903112840466935,
-        "comment": "ROCKSDR - SDR with Active Loop",
-        "url": "http://rocksdr.tunnel.ubersdr.org/",
-        "users": 0,
-        "maxusers": 20,
-        "loc": "IO91wm",
-        "country": "Greater London, United Kingdom",
+        "loc": "FN42dj",
+        "country": "Clinton, United States",
         "device": "UberSDR 0.1.69",
         "coverage": [
             [
@@ -1622,20 +1382,20 @@
     {
         "type": "latlon",
         "mode": "PhantomSDR",
-        "id": "kh2r.tunnel.ubersdr.org",
-        "lat": 41.77005115587091,
-        "lon": -74.3097635614557,
-        "comment": "KH2R - Classic Yardarm-A",
-        "url": "http://kh2r.tunnel.ubersdr.org/",
+        "id": "sdr.22dx.ru:8901",
+        "lat": 53.32952204928664,
+        "lon": 83.6291971465629,
+        "comment": "22dx.ru VertexSDR in Barnaul city, Altai region, Russia",
+        "url": "http://sdr.22dx.ru:8901/",
         "users": 0,
-        "maxusers": 40,
-        "loc": "FN21us",
-        "country": "Kerhonkson, United States",
-        "device": "UberSDR 0.1.69",
+        "maxusers": 100,
+        "loc": "NO13TH",
+        "country": "Barnaul, Russia",
+        "device": "22DX-Server 22DX-Server",
         "coverage": [
             [
-                10000,
-                30000000
+                432976000,
+                435024000
             ]
         ]
     },
@@ -1651,26 +1411,6 @@
         "maxusers": 10,
         "loc": "IO91ea",
         "country": "Whiteparish, United Kingdom",
-        "device": "UberSDR 0.1.69",
-        "coverage": [
-            [
-                10000,
-                30000000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "onl-odk.tunnel.ubersdr.org",
-        "lat": 51.159677233539334,
-        "lon": 2.713701762417029,
-        "comment": "ONL-ODK - Active Loop SDR",
-        "url": "http://onl-odk.tunnel.ubersdr.org/",
-        "users": 0,
-        "maxusers": 20,
-        "loc": "JO11id",
-        "country": "Nieuwpoort, Belgium",
         "device": "UberSDR 0.1.69",
         "coverage": [
             [
@@ -1702,60 +1442,20 @@
     {
         "type": "latlon",
         "mode": "PhantomSDR",
-        "id": "176.20.129.192:9080",
-        "lat": 50.757549744411385,
-        "lon": -2.0225736629282065,
-        "comment": "M0EYT - RX888SDR with WellGood Loop",
-        "url": "http://176.20.129.192:9080/",
+        "id": "websdr-jn59nk.ddnss.org:8901",
+        "lat": 49.435465362020295,
+        "lon": 11.121831921873808,
+        "comment": "\"Frankonia/Nuernberg/Glockenhof WebSDR,LF/MF/160/120/90/80/75/60/49/40/41 Experimental_test:31/3022/20/17/16/15/13/12/11/10/6/4/2m_and_70cm\"",
+        "url": "http://websdr-jn59nk.ddnss.org:8901/",
         "users": 0,
-        "maxusers": 10,
-        "loc": "IO80xs",
-        "country": "Corfe Mullen, United Kingdom",
-        "device": "UberSDR 0.1.69",
+        "maxusers": 100,
+        "loc": "JN59nk",
+        "country": "Nuremberg, Germany",
+        "device": "VertexSDR 20261126134644-64",
         "coverage": [
             [
-                10000,
-                30000000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "pd2rps.tunnel.ubersdr.org",
-        "lat": 52.93497158007172,
-        "lon": 5.781632639047837,
-        "comment": "PD2RPS - RX-888 MkII SDR, GPSDO, HyEndFed Multiband 40/20/10M",
-        "url": "http://pd2rps.tunnel.ubersdr.org/",
-        "users": 0,
-        "maxusers": 20,
-        "loc": "JO22vw",
-        "country": "Scharsterbrug, Netherlands",
-        "device": "UberSDR 0.1.69",
-        "coverage": [
-            [
-                10000,
-                30000000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "g7taj.tunnel.ubersdr.org",
-        "lat": 51.158952735179675,
-        "lon": -3.0295568017090106,
-        "comment": "G7TAJ - UberSDR (wet string currently)",
-        "url": "http://g7taj.tunnel.ubersdr.org/",
-        "users": 0,
-        "maxusers": 5,
-        "loc": "IO81ld",
-        "country": "Wembdon, United Kingdom",
-        "device": "UberSDR 0.1.69",
-        "coverage": [
-            [
-                10000,
-                30000000
+                1752000,
+                3800000
             ]
         ]
     },
@@ -1782,15 +1482,15 @@
     {
         "type": "latlon",
         "mode": "PhantomSDR",
-        "id": "on6ure-btl.tunnel.ubersdr.org",
-        "lat": 51.154957923247125,
-        "lon": 2.791987411306935,
-        "comment": "ON6URE-BTL - SDR with Active TerraBooster antenna RF.Guru",
-        "url": "http://on6ure-btl.tunnel.ubersdr.org/",
+        "id": "nc4j.tunnel.ubersdr.org",
+        "lat": 35.429970893415735,
+        "lon": -82.44764133669031,
+        "comment": "NC4J - SDR with T2FD",
+        "url": "http://nc4j.tunnel.ubersdr.org/",
         "users": 0,
-        "maxusers": 60,
-        "loc": "JO11jd",
-        "country": "Nieuwpoort, Belgium",
+        "maxusers": 20,
+        "loc": "EM85sk",
+        "country": "Henderson County, United States",
         "device": "UberSDR 0.1.69",
         "coverage": [
             [
@@ -1802,35 +1502,55 @@
     {
         "type": "latlon",
         "mode": "PhantomSDR",
-        "id": "ilowa-gmrs.com:8073",
-        "lat": 42.11410914015412,
-        "lon": -90.12388456549935,
-        "comment": "ILOWA-SDR",
-        "url": "http://ilowa-gmrs.com:8073/",
+        "id": "ve4ev.tunnel.ubersdr.org",
+        "lat": 49.856994773785004,
+        "lon": -97.02806324864575,
+        "comment": "VE4EV - baremetal-pc, efhw-wire",
+        "url": "http://ve4ev.tunnel.ubersdr.org/",
         "users": 0,
-        "maxusers": 200,
-        "loc": "EN42wc",
-        "country": "Carroll County, United States",
-        "device": "FernSDR",
+        "maxusers": 20,
+        "loc": "EN19lu",
+        "country": "Winnipeg, Canada",
+        "device": "UberSDR 0.1.69",
         "coverage": [
             [
-                3100000,
-                18600000
+                10000,
+                30000000
             ]
         ]
     },
     {
         "type": "latlon",
         "mode": "PhantomSDR",
-        "id": "w0ql.tunnel.ubersdr.org",
-        "lat": 39.59070851453422,
-        "lon": -104.28100762951094,
-        "comment": "W0QL - RX888 UberSDR 6BTV",
-        "url": "http://w0ql.tunnel.ubersdr.org/",
+        "id": "itajai.sdr.net.br:8083",
+        "lat": -26.921552185854885,
+        "lon": -48.777529182879384,
+        "comment": "SDR Itajai VHF",
+        "url": "http://itajai.sdr.net.br:8083/",
+        "users": 0,
+        "maxusers": 30,
+        "loc": "GG53ob",
+        "country": "Ilhota, Brazil",
+        "device": "WebSDR",
+        "coverage": [
+            [
+                144000000,
+                148000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "n7qxb.tunnel.ubersdr.org",
+        "lat": 40.67352182040131,
+        "lon": -111.81151529716944,
+        "comment": "N7QXB - N7QXB Salt Lake City Utah DN40",
+        "url": "http://n7qxb.tunnel.ubersdr.org/",
         "users": 0,
         "maxusers": 20,
-        "loc": "DM79uo",
-        "country": "Arapahoe County, United States",
+        "loc": "DN40cq",
+        "country": "Millcreek, United States",
         "device": "UberSDR 0.1.69",
         "coverage": [
             [
@@ -1862,6 +1582,366 @@
     {
         "type": "latlon",
         "mode": "PhantomSDR",
+        "id": "ubersdr.jl1edu.freeddns.org",
+        "lat": 35.538720263981084,
+        "lon": 139.6401488517586,
+        "comment": "JL1EDU - RX-888 mk II with HFDYLoop LZ1AQ clone active loop antenna. Tinker and improve!",
+        "url": "http://ubersdr.jl1edu.freeddns.org/",
+        "users": 0,
+        "maxusers": 20,
+        "loc": "PM95tm",
+        "country": "Yokohama, Japan",
+        "device": "UberSDR 0.1.69",
+        "coverage": [
+            [
+                10000,
+                30000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "kg6nfj.tunnel.ubersdr.org",
+        "lat": 39.636566529335475,
+        "lon": -84.12433623254749,
+        "comment": "KG6NFJ - RX-888 MkII w/ OCFD in attic",
+        "url": "http://kg6nfj.tunnel.ubersdr.org/",
+        "users": 0,
+        "maxusers": 25,
+        "loc": "EM79wp",
+        "country": "Centerville, United States",
+        "device": "UberSDR 0.1.69",
+        "coverage": [
+            [
+                10000,
+                30000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "7l4iou.tunnel.ubersdr.org",
+        "lat": 35.71373460746167,
+        "lon": 139.8895397116045,
+        "comment": "7L4IOU - RX888 with UHV10 vertical",
+        "url": "http://7l4iou.tunnel.ubersdr.org/",
+        "users": 0,
+        "maxusers": 20,
+        "loc": "PM95wr",
+        "country": "Edogawa, Japan",
+        "device": "UberSDR 0.1.69",
+        "coverage": [
+            [
+                10000,
+                30000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "176.20.129.192:9080",
+        "lat": 50.757549744411385,
+        "lon": -2.0225736629282065,
+        "comment": "M0EYT - RX888SDR with WellGood Loop",
+        "url": "http://176.20.129.192:9080/",
+        "users": 0,
+        "maxusers": 10,
+        "loc": "IO80xs",
+        "country": "Corfe Mullen, United Kingdom",
+        "device": "UberSDR 0.1.69",
+        "coverage": [
+            [
+                10000,
+                30000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "dk0kk.tunnel.ubersdr.org",
+        "lat": 50.82855157549401,
+        "lon": 6.61675188830396,
+        "comment": "DK0KK - /mobil",
+        "url": "http://dk0kk.tunnel.ubersdr.org/",
+        "users": 0,
+        "maxusers": 10,
+        "loc": "JO30ht",
+        "country": "Hochkirchen, Germany",
+        "device": "UberSDR 0.1.69",
+        "coverage": [
+            [
+                10000,
+                30000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "radio-crep.tail4af5c4.ts.net",
+        "lat": 20.136648317692835,
+        "lon": -98.72498306248569,
+        "comment": "Radio CREP SDR | 0-2.100 MHz / 6.925-7.485 MHz",
+        "url": "http://radio-crep.tail4af5c4.ts.net/",
+        "users": 0,
+        "maxusers": 50,
+        "loc": "EL00PD",
+        "country": "Camelia (Barrio la Camelia), Mexico",
+        "device": "NovaSDR 0.3.7",
+        "coverage": [
+            [
+                1,
+                2100000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "websdr-jn59nk.ddnss.org:8901",
+        "lat": 49.44104833295186,
+        "lon": 11.113946059357595,
+        "comment": "\"Frankonia/Nuernberg/Glockenhof WebSDR,LF/MF/160/120/90/80/75/60/49/40/41 Experimental_test:31/3022/20/17/16/15/13/12/11/10/6/4/2m_and_70cm\"",
+        "url": "http://websdr-jn59nk.ddnss.org:8901/",
+        "users": 0,
+        "maxusers": 100,
+        "loc": "JN59nk",
+        "country": "Nuremberg, Germany",
+        "device": "VertexSDR 20261126134644-64",
+        "coverage": [
+            [
+                5848000,
+                7896000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "vu3knb.co.in",
+        "lat": 10.132313534752424,
+        "lon": 76.47499038681622,
+        "comment": "VU3KNB WebSDR",
+        "url": "http://vu3knb.co.in/",
+        "users": 0,
+        "maxusers": 0,
+        "loc": "MK80fd",
+        "country": "Perumbavoor, India",
+        "device": "PhantomSDR+",
+        "coverage": [
+            [
+                7000000,
+                7200000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "hb3xdc.tunnel.ubersdr.org",
+        "lat": 47.06507297627222,
+        "lon": 8.300075913633936,
+        "comment": "HB3XDC - WebSDR Maihof-Rotsee - Luzern",
+        "url": "http://hb3xdc.tunnel.ubersdr.org/",
+        "users": 0,
+        "maxusers": 20,
+        "loc": "JN47db",
+        "country": "Lucerne, Switzerland",
+        "device": "UberSDR 0.1.69",
+        "coverage": [
+            [
+                10000,
+                30000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "g7taj.tunnel.ubersdr.org",
+        "lat": 51.158952735179675,
+        "lon": -3.0295568017090106,
+        "comment": "G7TAJ - UberSDR (wet string currently)",
+        "url": "http://g7taj.tunnel.ubersdr.org/",
+        "users": 0,
+        "maxusers": 5,
+        "loc": "IO81ld",
+        "country": "Wembdon, United Kingdom",
+        "device": "UberSDR 0.1.69",
+        "coverage": [
+            [
+                10000,
+                30000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "f4vtq.tunnel.ubersdr.org",
+        "lat": 48.98139906157016,
+        "lon": 5.706169909208819,
+        "comment": "F4VTQ - SDR with Active Loop",
+        "url": "http://f4vtq.tunnel.ubersdr.org/",
+        "users": 0,
+        "maxusers": 2,
+        "loc": "JN28ux",
+        "country": "Vigneulles-l\u00e8s-Hattonch\u00e2tel, France",
+        "device": "UberSDR 0.1.69",
+        "coverage": [
+            [
+                10000,
+                30000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "airsdr.tunnel.ubersdr.org",
+        "lat": 45.810989662012666,
+        "lon": 9.471999618524451,
+        "comment": "AIRSDR - AIR - Associazione Italiana Radioascolto - Public SDR",
+        "url": "http://airsdr.tunnel.ubersdr.org/",
+        "users": 0,
+        "maxusers": 50,
+        "loc": "JN45rt",
+        "country": "Calolziocorte, Italy",
+        "device": "UberSDR 0.1.69",
+        "coverage": [
+            [
+                10000,
+                30000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "ve6wz.tunnel.ubersdr.org",
+        "lat": 51.914586366063936,
+        "lon": -114.47097848477912,
+        "comment": "VE6WZ - 160m and MW remote station",
+        "url": "http://ve6wz.tunnel.ubersdr.org/",
+        "users": 0,
+        "maxusers": 2,
+        "loc": "DO21sv",
+        "country": "Mountain View County, Canada",
+        "device": "UberSDR 0.1.69",
+        "coverage": [
+            [
+                10000,
+                30000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "pd2rps.tunnel.ubersdr.org",
+        "lat": 52.93497158007172,
+        "lon": 5.781632639047837,
+        "comment": "PD2RPS - RX-888 MkII SDR, GPSDO, HyEndFed Multiband 40/20/10M",
+        "url": "http://pd2rps.tunnel.ubersdr.org/",
+        "users": 0,
+        "maxusers": 20,
+        "loc": "JO22vw",
+        "country": "Scharsterbrug, Netherlands",
+        "device": "UberSDR 0.1.69",
+        "coverage": [
+            [
+                10000,
+                30000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "louveira.websdr.com.br",
+        "lat": -23.229737048905168,
+        "lon": -46.9712067597467,
+        "comment": "SDR Louveira de 27 MHz",
+        "url": "http://louveira.websdr.com.br/",
+        "users": 0,
+        "maxusers": 50,
+        "loc": "GG66MS",
+        "country": "Jundia\u00ed, Brazil",
+        "device": "WebSDR",
+        "coverage": [
+            [
+                28000000,
+                29000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "novasdr.rigiremote.ch",
+        "lat": 47.01490093080034,
+        "lon": 8.54493789578088,
+        "comment": "NovaSDR 0-30 MHz Rigi 1'660m by HB9RYZ - CatSync support by HB3XDC",
+        "url": "http://novasdr.rigiremote.ch/",
+        "users": 0,
+        "maxusers": 100,
+        "loc": "JN47GA",
+        "country": "",
+        "device": "PhantomSDR+",
+        "coverage": [
+            [
+                0,
+                30000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "orlandia.sdr.net.br:9001",
+        "lat": -20.716035667963684,
+        "lon": -47.86787800411994,
+        "comment": "SDR Orl\u00e2ndia",
+        "url": "http://orlandia.sdr.net.br:9001/",
+        "users": 0,
+        "maxusers": 30,
+        "loc": "GG69bg",
+        "country": "Orl\u00e2ndia, Brazil",
+        "device": "WebSDR",
+        "coverage": [
+            [
+                3500000,
+                7500000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "sdr.22dx.ru:8901",
+        "lat": 53.3102932402533,
+        "lon": 83.62469451438163,
+        "comment": "22dx.ru VertexSDR in Barnaul city, Altai region, Russia",
+        "url": "http://sdr.22dx.ru:8901/",
+        "users": 0,
+        "maxusers": 100,
+        "loc": "NO13TH",
+        "country": "Barnaul, Russia",
+        "device": "22DX-Server 22DX-Server",
+        "coverage": [
+            [
+                26976000,
+                29024000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
         "id": "oe6add-1.tunnel.ubersdr.org",
         "lat": 47.066726443884946,
         "lon": 15.390541313801785,
@@ -1876,6 +1956,226 @@
             [
                 10000,
                 30000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "gm0udl-1.tunnel.ubersdr.org",
+        "lat": 57.593372739757385,
+        "lon": -4.216162737468528,
+        "comment": "GM0UDL-1 - RX888 with 30-17-12 Yagi",
+        "url": "http://gm0udl-1.tunnel.ubersdr.org/",
+        "users": 0,
+        "maxusers": 20,
+        "loc": "IO77vo",
+        "country": "Killen, United Kingdom",
+        "device": "UberSDR 0.1.69",
+        "coverage": [
+            [
+                10000,
+                30000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "kd6foz.tunnel.ubersdr.org",
+        "lat": 35.52560177767605,
+        "lon": -121.04311657892728,
+        "comment": "KD6FOZ - RX888 in a shed",
+        "url": "http://kd6foz.tunnel.ubersdr.org/",
+        "users": 0,
+        "maxusers": 20,
+        "loc": "CM95lm",
+        "country": "Cambria, United States",
+        "device": "UberSDR 0.1.69",
+        "coverage": [
+            [
+                10000,
+                30000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "gi3jmc.tunnel.ubersdr.org",
+        "lat": 55.06801430533303,
+        "lon": -6.540762417029069,
+        "comment": "GI3JMC - RX-888 with 9:1 random wire",
+        "url": "http://gi3jmc.tunnel.ubersdr.org/",
+        "users": 0,
+        "maxusers": 20,
+        "loc": "IO65rb",
+        "country": "Balnamore, United Kingdom",
+        "device": "UberSDR 0.1.69",
+        "coverage": [
+            [
+                10000,
+                30000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "gm0udl-3.tunnel.ubersdr.org",
+        "lat": 57.621731937132836,
+        "lon": -4.196255817502098,
+        "comment": "GM0UDL-3 - RX888 with K9AY",
+        "url": "http://gm0udl-3.tunnel.ubersdr.org/",
+        "users": 0,
+        "maxusers": 10,
+        "loc": "IO77vo",
+        "country": "Killen, United Kingdom",
+        "device": "UberSDR 0.1.69",
+        "coverage": [
+            [
+                10000,
+                30000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "gm0udl-2.tunnel.ubersdr.org",
+        "lat": 57.60758621347372,
+        "lon": -4.210378957808804,
+        "comment": "GM0UDL-2 - RX888 with 40m 4 Square",
+        "url": "http://gm0udl-2.tunnel.ubersdr.org/",
+        "users": 0,
+        "maxusers": 20,
+        "loc": "IO77vo",
+        "country": "Killen, United Kingdom",
+        "device": "UberSDR 0.1.69",
+        "coverage": [
+            [
+                10000,
+                30000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "ubersdr.on8st.be",
+        "lat": 51.028659075303274,
+        "lon": 4.6365690852216375,
+        "comment": "ON8ST - ON8ST SDR on MicroHAM Antenna Switch",
+        "url": "http://ubersdr.on8st.be/",
+        "users": 0,
+        "maxusers": 20,
+        "loc": "JO21ha",
+        "country": "Bonheiden, Belgium",
+        "device": "UberSDR 0.1.69",
+        "coverage": [
+            [
+                10000,
+                30000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "caxias.sdr.net.br:8073",
+        "lat": -29.27140859845884,
+        "lon": -51.12678133821622,
+        "comment": "SDR Caxias do Sul",
+        "url": "http://caxias.sdr.net.br:8073/",
+        "users": 0,
+        "maxusers": 30,
+        "loc": "GG40kr",
+        "country": "Caxias do Sul, Brazil",
+        "device": "FernSDR",
+        "coverage": [
+            [
+                2499050,
+                8499050
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "meteo.ddns.net:9002",
+        "lat": 49.63494419012741,
+        "lon": 16.136779049362936,
+        "comment": "OK2CPV test: IQ sampler + SNDcard 192k",
+        "url": "http://meteo.ddns.net:9002/",
+        "users": 0,
+        "maxusers": 5,
+        "loc": "JN89BP",
+        "country": "Sn\u011b\u017en\u00e9, Czechia",
+        "device": "FernSDR",
+        "coverage": [
+            [
+                0,
+                192000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "paraibuna.websdr.com.br:8901",
+        "lat": -23.354567368581677,
+        "lon": -45.707211184863056,
+        "comment": "SDR Paraibuna, SP, Multiband 80,40,20",
+        "url": "http://paraibuna.websdr.com.br:8901/",
+        "users": 0,
+        "maxusers": 50,
+        "loc": "GG76dp",
+        "country": "Paraibuna, Brazil",
+        "device": "Websdr",
+        "coverage": [
+            [
+                3500000,
+                14500000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "kh2r.tunnel.ubersdr.org",
+        "lat": 41.77005115587091,
+        "lon": -74.3097635614557,
+        "comment": "KH2R - Classic Yardarm-A",
+        "url": "http://kh2r.tunnel.ubersdr.org/",
+        "users": 0,
+        "maxusers": 40,
+        "loc": "FN21us",
+        "country": "Kerhonkson, United States",
+        "device": "UberSDR 0.1.69",
+        "coverage": [
+            [
+                10000,
+                30000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "sdr.22dx.ru:8901",
+        "lat": 53.30027965972381,
+        "lon": 83.64001579308766,
+        "comment": "22dx.ru VertexSDR in Barnaul city, Altai region, Russia",
+        "url": "http://sdr.22dx.ru:8901/",
+        "users": 0,
+        "maxusers": 100,
+        "loc": "NO13TH",
+        "country": "Barnaul, Russia",
+        "device": "22DX-Server 22DX-Server",
+        "coverage": [
+            [
+                13983000,
+                14367000
             ]
         ]
     },
@@ -1902,40 +2202,160 @@
     {
         "type": "latlon",
         "mode": "PhantomSDR",
-        "id": "sdr.22dx.ru:8901",
-        "lat": 53.29326661326009,
-        "lon": 83.61051461051346,
-        "comment": "22dx.ru VertexSDR in Barnaul city, Altai region, Russia",
-        "url": "http://sdr.22dx.ru:8901/",
+        "id": "rocksdr.tunnel.ubersdr.org",
+        "lat": 51.52285149156939,
+        "lon": -0.12903112840466935,
+        "comment": "ROCKSDR - SDR with Active Loop",
+        "url": "http://rocksdr.tunnel.ubersdr.org/",
         "users": 0,
-        "maxusers": 100,
-        "loc": "NO13TH",
-        "country": "Barnaul, Russia",
-        "device": "22DX-Server 22DX-Server",
+        "maxusers": 20,
+        "loc": "IO91wm",
+        "country": "Greater London, United Kingdom",
+        "device": "UberSDR 0.1.69",
         "coverage": [
             [
-                143976000,
-                146024000
+                10000,
+                30000000
             ]
         ]
     },
     {
         "type": "latlon",
         "mode": "PhantomSDR",
-        "id": "stuey3d.tunnel.ubersdr.org",
-        "lat": 52.31589879453727,
-        "lon": -0.8863456931410698,
-        "comment": "STUEY3D - MLA30+ (2.8m Quad Loop/Garden/Facing NW/SE)",
-        "url": "http://stuey3d.tunnel.ubersdr.org/",
+        "id": "ea1fjg.tunnel.ubersdr.org",
+        "lat": 43.30792870222019,
+        "lon": -8.30199427786679,
+        "comment": "EA1FJG - SDR with Active Loop",
+        "url": "http://ea1fjg.tunnel.ubersdr.org/",
         "users": 0,
         "maxusers": 20,
-        "loc": "IO92nh",
-        "country": "Pitsford, United Kingdom",
+        "loc": "IN53uh",
+        "country": "Cambre, Spain",
         "device": "UberSDR 0.1.69",
         "coverage": [
             [
                 10000,
                 30000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "gm0udl.tunnel.ubersdr.org",
+        "lat": 57.59208121614405,
+        "lon": -4.210460135805294,
+        "comment": "GM0UDL - RX888 with 10-15-20 Yagi",
+        "url": "http://gm0udl.tunnel.ubersdr.org/",
+        "users": 0,
+        "maxusers": 20,
+        "loc": "IO77vo",
+        "country": "Killen, United Kingdom",
+        "device": "UberSDR 0.1.69",
+        "coverage": [
+            [
+                10000,
+                30000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "sdr20.ddns.net:9000",
+        "lat": 38.07987056534676,
+        "lon": 23.78128107118334,
+        "comment": "GEORGE Iraklio, Athens GR",
+        "url": "http://sdr20.ddns.net:9000/",
+        "users": 0,
+        "maxusers": 100,
+        "loc": "KM18vb",
+        "country": "Municipal Unit of Pefki, Greece",
+        "device": "PhantomSDR+ v.6.1.0",
+        "coverage": [
+            [
+                0,
+                2399980
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "websdr-jn59nk.ddnss.org:8901",
+        "lat": 49.43447352559701,
+        "lon": 11.144490959029525,
+        "comment": "\"Frankonia/Nuernberg/Glockenhof WebSDR,LF/MF/160/120/90/80/75/60/49/40/41 Experimental_test:31/3022/20/17/16/15/13/12/11/10/6/4/2m_and_70cm\"",
+        "url": "http://websdr-jn59nk.ddnss.org:8901/",
+        "users": 0,
+        "maxusers": 100,
+        "loc": "JN59nk",
+        "country": "Nuremberg, Germany",
+        "device": "VertexSDR 20261126134644-64",
+        "coverage": [
+            [
+                3800000,
+                5848000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "alfredomarcondes.sdr.net.br:37001",
+        "lat": -21.92191962310216,
+        "lon": -51.474610742351416,
+        "comment": "SDR Alfredo Marcondes",
+        "url": "http://alfredomarcondes.sdr.net.br:37001/",
+        "users": 0,
+        "maxusers": 30,
+        "loc": "GG48gb",
+        "country": "Presidente Bernardes, Brazil",
+        "device": "WebSDR",
+        "coverage": [
+            [
+                3500000,
+                7400000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "itapeva.websdr.com.br:8901",
+        "lat": -23.67437266346227,
+        "lon": -48.89357907988098,
+        "comment": "SDR Itapeva, Multiband 160,80,40,30,20,15,12,10",
+        "url": "http://itapeva.websdr.com.br:8901/",
+        "users": 0,
+        "maxusers": 50,
+        "loc": "GG56NH",
+        "country": "Itapeva, Brazil",
+        "device": "WebSDR",
+        "coverage": [
+            [
+                1500000,
+                29000000
+            ]
+        ]
+    },
+    {
+        "type": "latlon",
+        "mode": "PhantomSDR",
+        "id": "crapoca.websdr.com.br:8073",
+        "lat": -21.762379530022127,
+        "lon": -46.53960395208668,
+        "comment": "SDR Po\u00e7os de Caldas, VHF",
+        "url": "http://crapoca.websdr.com.br:8073/",
+        "users": 0,
+        "maxusers": 50,
+        "loc": "GG68rf",
+        "country": "Po\u00e7os de Caldas, Brazil",
+        "device": "OpenWebRX",
+        "coverage": [
+            [
+                144000000,
+                148000000
             ]
         ]
     },
@@ -1982,135 +2402,15 @@
     {
         "type": "latlon",
         "mode": "PhantomSDR",
-        "id": "na5b.com:8080",
-        "lat": 38.78341317616541,
-        "lon": -77.20366071564813,
-        "comment": "NA5B - NA5B SDR with Multiband Antenna",
-        "url": "http://na5b.com:8080/",
-        "users": 0,
-        "maxusers": 100,
-        "loc": "FM18js",
-        "country": "Springfield, United States",
-        "device": "UberSDR 0.1.69",
-        "coverage": [
-            [
-                10000,
-                30000000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "ubersdr.febo.com",
-        "lat": 39.71614309147784,
-        "lon": -84.19277859159227,
-        "comment": "N8UR - RX888 with 80M EFHW",
-        "url": "http://ubersdr.febo.com/",
-        "users": 0,
-        "maxusers": 10,
-        "loc": "EM79vr",
-        "country": "Dayton, United States",
-        "device": "UberSDR 0.1.69",
-        "coverage": [
-            [
-                10000,
-                30000000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "ubersdr.on8st.be",
-        "lat": 51.028659075303274,
-        "lon": 4.6365690852216375,
-        "comment": "ON8ST - ON8ST SDR on MicroHAM Antenna Switch",
-        "url": "http://ubersdr.on8st.be/",
+        "id": "onl-odk.tunnel.ubersdr.org",
+        "lat": 51.159677233539334,
+        "lon": 2.713701762417029,
+        "comment": "ONL-ODK - Active Loop SDR",
+        "url": "http://onl-odk.tunnel.ubersdr.org/",
         "users": 0,
         "maxusers": 20,
-        "loc": "JO21ha",
-        "country": "Bonheiden, Belgium",
-        "device": "UberSDR 0.1.69",
-        "coverage": [
-            [
-                10000,
-                30000000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "vu3knb.co.in",
-        "lat": 10.132313534752424,
-        "lon": 76.47499038681622,
-        "comment": "VU3KNB WebSDR",
-        "url": "http://vu3knb.co.in/",
-        "users": 0,
-        "maxusers": 0,
-        "loc": "MK80fd",
-        "country": "Perumbavoor, India",
-        "device": "PhantomSDR+",
-        "coverage": [
-            [
-                7000000,
-                7200000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "orlandia.sdr.net.br:9001",
-        "lat": -20.716035667963684,
-        "lon": -47.86787800411994,
-        "comment": "SDR Orl\u00e2ndia",
-        "url": "http://orlandia.sdr.net.br:9001/",
-        "users": 0,
-        "maxusers": 30,
-        "loc": "GG69bg",
-        "country": "Orl\u00e2ndia, Brazil",
-        "device": "WebSDR",
-        "coverage": [
-            [
-                3500000,
-                7500000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "alfredomarcondes.sdr.net.br:37001",
-        "lat": -21.92191962310216,
-        "lon": -51.474610742351416,
-        "comment": "SDR Alfredo Marcondes",
-        "url": "http://alfredomarcondes.sdr.net.br:37001/",
-        "users": 0,
-        "maxusers": 30,
-        "loc": "GG48gb",
-        "country": "Presidente Bernardes, Brazil",
-        "device": "WebSDR",
-        "coverage": [
-            [
-                3500000,
-                7400000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "ve4ev.tunnel.ubersdr.org",
-        "lat": 49.856994773785004,
-        "lon": -97.02806324864575,
-        "comment": "VE4EV - baremetal-pc, efhw-wire",
-        "url": "http://ve4ev.tunnel.ubersdr.org/",
-        "users": 0,
-        "maxusers": 20,
-        "loc": "EN19lu",
-        "country": "Winnipeg, Canada",
+        "loc": "JO11id",
+        "country": "Nieuwpoort, Belgium",
         "device": "UberSDR 0.1.69",
         "coverage": [
             [
@@ -2142,55 +2442,35 @@
     {
         "type": "latlon",
         "mode": "PhantomSDR",
-        "id": "novasdr.rigiremote.ch",
-        "lat": 47.01490093080034,
-        "lon": 8.54493789578088,
-        "comment": "NovaSDR 0-30 MHz Rigi 1'660m by HB9RYZ - CatSync support by HB3XDC",
-        "url": "http://novasdr.rigiremote.ch/",
+        "id": "py2kpe.homeip.net:8901",
+        "lat": -23.37620626382849,
+        "lon": -46.70052346074617,
+        "comment": "SDR Serra da Cantareira, SP, Multiband 27 MHz, VHF, UHF e 1.2 GHz",
+        "url": "http://py2kpe.homeip.net:8901/",
         "users": 0,
-        "maxusers": 100,
-        "loc": "JN47GA",
-        "country": "",
-        "device": "PhantomSDR+",
+        "maxusers": 50,
+        "loc": "GG66PO",
+        "country": "Caieiras, Brazil",
+        "device": "OpenWebRX",
         "coverage": [
             [
-                0,
-                30000000
+                27000000,
+                1300000000
             ]
         ]
     },
     {
         "type": "latlon",
         "mode": "PhantomSDR",
-        "id": "dl1eyr.tunnel.ubersdr.org",
-        "lat": 48.16256485084306,
-        "lon": 11.540451132982374,
-        "comment": "DL1EYR - SDR with Active Loop",
-        "url": "http://dl1eyr.tunnel.ubersdr.org/",
+        "id": "w0ql.tunnel.ubersdr.org",
+        "lat": 39.59070851453422,
+        "lon": -104.28100762951094,
+        "comment": "W0QL - RX888 UberSDR 6BTV",
+        "url": "http://w0ql.tunnel.ubersdr.org/",
         "users": 0,
         "maxusers": 20,
-        "loc": "JN58sd",
-        "country": "Munich, Germany",
-        "device": "UberSDR 0.1.68",
-        "coverage": [
-            [
-                10000,
-                30000000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "gm0udl-2.tunnel.ubersdr.org",
-        "lat": 57.60758621347372,
-        "lon": -4.210378957808804,
-        "comment": "GM0UDL-2 - RX888 with 40m 4 Square",
-        "url": "http://gm0udl-2.tunnel.ubersdr.org/",
-        "users": 0,
-        "maxusers": 20,
-        "loc": "IO77vo",
-        "country": "Killen, United Kingdom",
+        "loc": "DM79uo",
+        "country": "Arapahoe County, United States",
         "device": "UberSDR 0.1.69",
         "coverage": [
             [
@@ -2202,80 +2482,40 @@
     {
         "type": "latlon",
         "mode": "PhantomSDR",
-        "id": "nc4j.tunnel.ubersdr.org",
-        "lat": 35.429970893415735,
-        "lon": -82.44764133669031,
-        "comment": "NC4J - SDR with T2FD",
-        "url": "http://nc4j.tunnel.ubersdr.org/",
+        "id": "websdr.dynv6.net:8901",
+        "lat": -22.460285458152132,
+        "lon": -44.06125406271458,
+        "comment": "SDR Volta Redonda",
+        "url": "http://websdr.dynv6.net:8901/",
         "users": 0,
-        "maxusers": 20,
-        "loc": "EM85sk",
-        "country": "Henderson County, United States",
-        "device": "UberSDR 0.1.69",
+        "maxusers": 30,
+        "loc": "GG77xm",
+        "country": "Calif\u00f3rnia da Barra, Brazil",
+        "device": "WebSDR",
         "coverage": [
             [
-                10000,
-                30000000
+                7000000,
+                148000000
             ]
         ]
     },
     {
         "type": "latlon",
         "mode": "PhantomSDR",
-        "id": "ve2sus.tunnel.ubersdr.org",
-        "lat": 45.47392214084078,
-        "lon": -73.69417692835889,
-        "comment": "VE2SUS - Chromatel/VE2SUS Listening Station uber.ve2sus.com",
-        "url": "http://ve2sus.tunnel.ubersdr.org/",
+        "id": "ilowa-gmrs.com:8073",
+        "lat": 42.11410914015412,
+        "lon": -90.12388456549935,
+        "comment": "ILOWA-SDR",
+        "url": "http://ilowa-gmrs.com:8073/",
         "users": 0,
-        "maxusers": 5,
-        "loc": "FN35dl",
-        "country": "Montreal, Canada",
-        "device": "UberSDR 0.1.69",
+        "maxusers": 200,
+        "loc": "EN42wc",
+        "country": "Carroll County, United States",
+        "device": "FernSDR",
         "coverage": [
             [
-                10000,
-                30000000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "m9twm-1.tunnel.ubersdr.org",
-        "lat": 53.39236617837797,
-        "lon": -1.5365161364156559,
-        "comment": "M9TWM-1 - Loxley on the Air",
-        "url": "http://m9twm-1.tunnel.ubersdr.org/",
-        "users": 0,
-        "maxusers": 20,
-        "loc": "IO93fj",
-        "country": "Sheffield, United Kingdom",
-        "device": "UberSDR 0.1.69",
-        "coverage": [
-            [
-                10000,
-                30000000
-            ]
-        ]
-    },
-    {
-        "type": "latlon",
-        "mode": "PhantomSDR",
-        "id": "kg6nfj.tunnel.ubersdr.org",
-        "lat": 39.636566529335475,
-        "lon": -84.12433623254749,
-        "comment": "KG6NFJ - RX-888 MkII w/ OCFD in attic",
-        "url": "http://kg6nfj.tunnel.ubersdr.org/",
-        "users": 0,
-        "maxusers": 25,
-        "loc": "EM79wp",
-        "country": "Centerville, United States",
-        "device": "UberSDR 0.1.69",
-        "coverage": [
-            [
-                10000,
-                30000000
+                3100000,
+                18600000
             ]
         ]
     }
