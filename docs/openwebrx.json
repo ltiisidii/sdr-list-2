@@ -7,7 +7,7 @@
         "lon": -0.45002051405630406,
         "comment": "Located in Bedford UK OpenWebRX+ SDRPlay RSP1A LF/MF/HF/VHF/UHF <br> + RTL-SDR Blog V3 for ABS-D Open Map to view Plots. Ask before tuning.",
         "url": "http://remoteradio.changeip.org:8077/",
-        "device": "OpenWebRX 1.2.134"
+        "device": "OpenWebRX 1.2.135"
     },
     {
         "type": "latlon",
@@ -92,6 +92,26 @@
     {
         "type": "latlon",
         "mode": "OpenWebRX",
+        "id": "sdr.vk4dl.com",
+        "lat": -20.378674717558038,
+        "lon": 148.60907337265698,
+        "comment": "VK4DL/SDR1",
+        "url": "https://sdr.vk4dl.com/",
+        "device": "OpenWebRX 1.2.135"
+    },
+    {
+        "type": "latlon",
+        "mode": "OpenWebRX",
+        "id": "sdr2.vk4dl.com",
+        "lat": -20.378674717558038,
+        "lon": 148.60957337265697,
+        "comment": "VK4DL/SDR2",
+        "url": "https://sdr2.vk4dl.com/",
+        "device": "OpenWebRX 1.2.135"
+    },
+    {
+        "type": "latlon",
+        "mode": "OpenWebRX",
         "id": "tsc-radio.ddns.net",
         "lat": 45.4994238,
         "lon": 9.2209586,
@@ -128,6 +148,16 @@
         "comment": "OpenWebRX Saltonet on Salto do Lontra",
         "url": "http://sdr.saltonet.inf.br:8073/",
         "device": "OpenWebRX 1.2.135"
+    },
+    {
+        "type": "latlon",
+        "mode": "OpenWebRX",
+        "id": "websdr.dk0od.de:8073",
+        "lat": 48.424016,
+        "lon": 11.268346,
+        "comment": "DK0OD - WebSDR",
+        "url": "http://websdr.dk0od.de:8073/",
+        "device": "OpenWebRX 1.2.1"
     },
     {
         "type": "latlon",
@@ -188,6 +218,16 @@
         "comment": "S52MP",
         "url": "https://sdr.v4.si/",
         "device": "OpenWebRX 1.2.135"
+    },
+    {
+        "type": "latlon",
+        "mode": "OpenWebRX",
+        "id": "sdr.alaro.ovh",
+        "lat": 39.7059572222933,
+        "lon": 2.789757317791,
+        "comment": "SDR-Alar\u00f3 (Mallorca)",
+        "url": "https://sdr.alaro.ovh/",
+        "device": "OpenWebRX 1.2.133"
     },
     {
         "type": "latlon",
@@ -692,6 +732,16 @@
     {
         "type": "latlon",
         "mode": "OpenWebRX",
+        "id": "iz1mlt.ddns.net:8074",
+        "lat": 44.554357173021536,
+        "lon": 8.938644946335298,
+        "comment": "IZ1MLT",
+        "url": "http://iz1mlt.ddns.net:8074/",
+        "device": "OpenWebRX 1.2.135"
+    },
+    {
+        "type": "latlon",
+        "mode": "OpenWebRX",
         "id": "dh9fg.dynv6.net:5000",
         "lat": 48.102355,
         "lon": 10.770587,
@@ -748,6 +798,16 @@
         "comment": "[Hahnenkamm 70cm]",
         "url": "http://sdr-hahnenkamm.de:8071/",
         "device": "OpenWebRX 1.2.133"
+    },
+    {
+        "type": "latlon",
+        "mode": "OpenWebRX",
+        "id": "lw6dsm.sytes.net:8073",
+        "lat": -34.5903385739189,
+        "lon": -58.393383528043934,
+        "comment": "LW6DSM",
+        "url": "http://lw6dsm.sytes.net:8073/",
+        "device": "OpenWebRX 1.2.134"
     },
     {
         "type": "latlon",
@@ -882,16 +942,6 @@
     {
         "type": "latlon",
         "mode": "OpenWebRX",
-        "id": "sdrwifi.gaialabs.ch",
-        "lat": 47.0390700080659,
-        "lon": 6.97286126193236,
-        "comment": "HB9HRL",
-        "url": "https://sdrwifi.gaialabs.ch/",
-        "device": "OpenWebRX 1.2.134"
-    },
-    {
-        "type": "latlon",
-        "mode": "OpenWebRX",
         "id": "or6rdgnhaty0yo55.myfritz.net:88",
         "lat": 51.59189926986444,
         "lon": 7.57053339481355,
@@ -928,16 +978,6 @@
         "comment": "EA8DJF",
         "url": "http://ea8djfsdr.ddns.net:8090/",
         "device": "OpenWebRX 1.2.43"
-    },
-    {
-        "type": "latlon",
-        "mode": "OpenWebRX",
-        "id": "vpn14585.unicoip.org:22528",
-        "lat": 44.60927,
-        "lon": 11.842558,
-        "comment": "GRUPPO RADIOAMATORI ARGENTA",
-        "url": "http://vpn14585.unicoip.org:22528/",
-        "device": "OpenWebRX 1.2.133"
     },
     {
         "type": "latlon",
@@ -1192,16 +1232,6 @@
     {
         "type": "latlon",
         "mode": "OpenWebRX",
-        "id": "sdr001.zapto.org:8073",
-        "lat": 43.1057703628723,
-        "lon": 0.719141014741638,
-        "comment": "SDR001-France-Dept31-CB-Ham-PMR&DMR",
-        "url": "http://sdr001.zapto.org:8073/",
-        "device": "OpenWebRX 1.2.135"
-    },
-    {
-        "type": "latlon",
-        "mode": "OpenWebRX",
         "id": "webrx.ddns.net",
         "lat": 45.621818243796696,
         "lon": 19.54714916298752,
@@ -1307,7 +1337,7 @@
         "lon": 8.32907152225073,
         "comment": "HB9EUE",
         "url": "http://websdr.hb9eue.radio:8901/",
-        "device": "OpenWebRX 1.2.134"
+        "device": "OpenWebRX 1.2.135"
     },
     {
         "type": "latlon",
@@ -1422,16 +1452,6 @@
     {
         "type": "latlon",
         "mode": "OpenWebRX",
-        "id": "sdr2.vk4dl.com",
-        "lat": -20.378674717558038,
-        "lon": 148.60907337265698,
-        "comment": "VK4DL/SDR2",
-        "url": "https://sdr2.vk4dl.com/",
-        "device": "OpenWebRX 1.2.135"
-    },
-    {
-        "type": "latlon",
-        "mode": "OpenWebRX",
         "id": "websdr.pi1utr.hamnet.nl:8073",
         "lat": 52.01013427597713,
         "lon": 5.053865780281797,
@@ -1458,6 +1478,16 @@
         "comment": "WE6K San Francisco",
         "url": "https://sdr.we6k.com/",
         "device": "OpenWebRX 1.2.135"
+    },
+    {
+        "type": "latlon",
+        "mode": "OpenWebRX",
+        "id": "sdrtoyb.ddns.net:8074",
+        "lat": 60.5680861,
+        "lon": 9.1027427,
+        "comment": "SDRplay (Antenna: Long Wire and 1:9 Balun)",
+        "url": "http://sdrtoyb.ddns.net:8074/",
+        "device": "OpenWebRX 1.2.134"
     },
     {
         "type": "latlon",
@@ -1588,6 +1618,16 @@
         "comment": "SDROliva EA5JMY",
         "url": "https://sdroliva.ddns.net/",
         "device": "OpenWebRX 1.2.134"
+    },
+    {
+        "type": "latlon",
+        "mode": "OpenWebRX",
+        "id": "ambientscapewebsdr.uk",
+        "lat": 51.5857859140007,
+        "lon": -0.3543312811086663,
+        "comment": "Ambientscape WebSDR \u0f5f\u0fb3\u0f0b\u0f56\u0f0b\u0f66\u0fa1\u0f7c\u0f44\u0f0b",
+        "url": "https://ambientscapewebsdr.uk/",
+        "device": "OpenWebRX 1.2.76"
     },
     {
         "type": "latlon",
@@ -1837,7 +1877,7 @@
         "lon": 12.553842125686007,
         "comment": "RTL-SDR Experimental (IK4PKL)",
         "url": "http://ik4pkl.ddns.net:8073/",
-        "device": "OpenWebRX 1.2.134"
+        "device": "OpenWebRX 1.2.135"
     },
     {
         "type": "latlon",
@@ -2097,7 +2137,7 @@
         "lon": -8.74601459503173,
         "comment": "SDRPT2 - WebSDR VHF/UHF/CB/10m",
         "url": "http://sdrpt.dynip.sapo.pt:8073/",
-        "device": "OpenWebRX 1.2.134"
+        "device": "OpenWebRX 1.2.135"
     },
     {
         "type": "latlon",
@@ -2202,6 +2242,16 @@
     {
         "type": "latlon",
         "mode": "OpenWebRX",
+        "id": "sdr.cqnet.org:8073",
+        "lat": 57.779869,
+        "lon": 14.161133,
+        "comment": "SA7SVR",
+        "url": "http://sdr.cqnet.org:8073/",
+        "device": "OpenWebRX 1.2.116"
+    },
+    {
+        "type": "latlon",
+        "mode": "OpenWebRX",
         "id": "f1riq.freeboxos.fr",
         "lat": 47.34852067723554,
         "lon": 0.6718675060378443,
@@ -2262,16 +2312,6 @@
     {
         "type": "latlon",
         "mode": "OpenWebRX",
-        "id": "fullerton.w6mfb.com",
-        "lat": 33.861090595913474,
-        "lon": -117.88901509985612,
-        "comment": "W6MFB/FULLERTON",
-        "url": "https://fullerton.w6mfb.com/",
-        "device": "OpenWebRX 1.2.130"
-    },
-    {
-        "type": "latlon",
-        "mode": "OpenWebRX",
         "id": "sv3aqo.zapto.org",
         "lat": 38.22941639662544,
         "lon": 21.74211604483649,
@@ -2298,16 +2338,6 @@
         "comment": "M0LHI",
         "url": "https://radio.nkpa.co.uk/",
         "device": "OpenWebRX 1.2.130"
-    },
-    {
-        "type": "latlon",
-        "mode": "OpenWebRX",
-        "id": "wr15.duckdns.org:8073",
-        "lat": 52.30386179445656,
-        "lon": -2.5920519635755968,
-        "comment": "M8YRT OWRX No.2",
-        "url": "http://wr15.duckdns.org:8073/",
-        "device": "OpenWebRX 1.2.135"
     },
     {
         "type": "latlon",
@@ -2367,7 +2397,7 @@
         "lon": -8.74601459503173,
         "comment": "SDRPT2 - WebSDR VHF/UHF/CB/10m",
         "url": "http://sdrpt.ddns.net:8073/",
-        "device": "OpenWebRX 1.2.134"
+        "device": "OpenWebRX 1.2.135"
     },
     {
         "type": "latlon",
@@ -2922,6 +2952,16 @@
     {
         "type": "latlon",
         "mode": "OpenWebRX",
+        "id": "rnestoe.myddns.me:8073",
+        "lat": 42.4768714735401,
+        "lon": 14.1814866065979,
+        "comment": "SDR Pescara 1 Khz - 1700 Mhz Antenna AOR SA-7000",
+        "url": "http://rnestoe.myddns.me:8073/",
+        "device": "OpenWebRX 1.2.135"
+    },
+    {
+        "type": "latlon",
+        "mode": "OpenWebRX",
         "id": "sdr.radioklub.fel.cvut.cz",
         "lat": 50.10292,
         "lon": 14.39332,
@@ -2948,6 +2988,16 @@
         "comment": "RCC01 HF/VHF/UHF Danville, CA",
         "url": "http://sdr01.ionic1k.net/",
         "device": "OpenWebRX 1.2.134"
+    },
+    {
+        "type": "latlon",
+        "mode": "OpenWebRX",
+        "id": "itparadies.duckdns.org:8073",
+        "lat": 47.7306,
+        "lon": 8.7748,
+        "comment": "ITParadies",
+        "url": "http://itparadies.duckdns.org:8073/",
+        "device": "OpenWebRX 1.2.135"
     },
     {
         "type": "latlon",
@@ -3117,7 +3167,7 @@
         "lon": 58.978027343749986,
         "comment": "Magnitogorsk SDR",
         "url": "https://sdr.ssergeym.ru/",
-        "device": "OpenWebRX 1.2.134"
+        "device": "OpenWebRX 1.2.135"
     },
     {
         "type": "latlon",
@@ -3437,7 +3487,7 @@
         "lon": 5.764880370406926,
         "comment": "Pulsar 3.5MTR (antenne Moxon richting noord horizontaal)",
         "url": "https://pulsardx.nl/",
-        "device": "OpenWebRX 1.2.123"
+        "device": "OpenWebRX 1.2.135"
     },
     {
         "type": "latlon",
@@ -3508,16 +3558,6 @@
         "comment": "FR08YG - Montcy-Saint-Pierre",
         "url": "https://sdr-1.giarel.li/",
         "device": "OpenWebRX 1.2.125"
-    },
-    {
-        "type": "latlon",
-        "mode": "OpenWebRX",
-        "id": "200.3.222.105:8073",
-        "lat": -33.33864750337512,
-        "lon": -60.199265956549475,
-        "comment": "LU9ERV  San Nicolas Bs.As. Argentina",
-        "url": "http://200.3.222.105:8073/",
-        "device": "OpenWebRX 1.2.2"
     },
     {
         "type": "latlon",
@@ -3837,7 +3877,7 @@
         "lon": -76.23,
         "comment": "K4MJV WebSDR",
         "url": "https://sdr.k4mjv.com/",
-        "device": "OpenWebRX 1.2.133"
+        "device": "OpenWebRX 1.2.135"
     },
     {
         "type": "latlon",
@@ -3848,6 +3888,16 @@
         "comment": "F4NMH",
         "url": "https://websdr.f4nmh.fr/",
         "device": "OpenWebRX 1.2.134"
+    },
+    {
+        "type": "latlon",
+        "mode": "OpenWebRX",
+        "id": "iu2mch.duckdns.org",
+        "lat": 45.464805,
+        "lon": 9.094794,
+        "comment": "IU2MCH HF-VHF-UHF-Air Band",
+        "url": "https://iu2mch.duckdns.org/",
+        "device": "OpenWebRX 1.2.135"
     },
     {
         "type": "latlon",
@@ -3912,6 +3962,16 @@
     {
         "type": "latlon",
         "mode": "OpenWebRX",
+        "id": "81.56.71.174:8073",
+        "lat": 42.4278739255961,
+        "lon": 14.1893975587338,
+        "comment": "SDR Sambuceto IZ6NAL Home",
+        "url": "http://81.56.71.174:8073/",
+        "device": "OpenWebRX 1.2.132"
+    },
+    {
+        "type": "latlon",
+        "mode": "OpenWebRX",
         "id": "dm2nt-vhf.goip.de",
         "lat": 51.49576973857054,
         "lon": 11.973930669902124,
@@ -3962,26 +4022,6 @@
     {
         "type": "latlon",
         "mode": "OpenWebRX",
-        "id": "sdr.f4iaa.fr",
-        "lat": 45.07391998147042,
-        "lon": 0.8520847817873767,
-        "comment": "F4IAA",
-        "url": "https://sdr.f4iaa.fr/",
-        "device": "OpenWebRX 1.2.134"
-    },
-    {
-        "type": "latlon",
-        "mode": "OpenWebRX",
-        "id": "sdribiza.ddns.net:8090",
-        "lat": 38.942025587567514,
-        "lon": 1.2763328326028445,
-        "comment": "EA6URA SDR",
-        "url": "http://sdribiza.ddns.net:8090/",
-        "device": "OpenWebRX 1.2.117"
-    },
-    {
-        "type": "latlon",
-        "mode": "OpenWebRX",
         "id": "m7het.com",
         "lat": 51.66379,
         "lon": -1.17336,
@@ -4022,12 +4062,12 @@
     {
         "type": "latlon",
         "mode": "OpenWebRX",
-        "id": "mogilev-sdr.duckdns.org:1234",
-        "lat": 53.95512103355935,
-        "lon": 30.32397910913394,
-        "comment": "Georgiy EU7WJ Mogilev WebSDR",
-        "url": "http://mogilev-sdr.duckdns.org:1234/",
-        "device": "OpenWebRX 1.2.133"
+        "id": "radioaxati.sytes.net:8073",
+        "lat": 37.660225005729245,
+        "lon": -5.526125812991597,
+        "comment": "VALLE DEL GUADALQUIVIR Receptor 144 - 145 MHz",
+        "url": "http://radioaxati.sytes.net:8073/",
+        "device": "OpenWebRX 1.2.135"
     },
     {
         "type": "latlon",
@@ -4088,5 +4128,35 @@
         "comment": "XV9HM/TBPi5",
         "url": "https://rxtbpi5.hmpepca.com/",
         "device": "OpenWebRX 1.2.134"
+    },
+    {
+        "type": "latlon",
+        "mode": "OpenWebRX",
+        "id": "ve2mxj.com",
+        "lat": 48.43,
+        "lon": -71.07,
+        "comment": "[CallVE2MXJsign]",
+        "url": "https://ve2mxj.com/",
+        "device": "OpenWebRX 1.2.135"
+    },
+    {
+        "type": "latlon",
+        "mode": "OpenWebRX",
+        "id": "rxxvhm6.hmpepca.com",
+        "lat": 20.772078809661757,
+        "lon": 105.3120005499337,
+        "comment": "XV9HM/HB6",
+        "url": "https://rxxvhm6.hmpepca.com/",
+        "device": "OpenWebRX 1.2.134"
+    },
+    {
+        "type": "latlon",
+        "mode": "OpenWebRX",
+        "id": "rpi.taila1ac3.ts.net",
+        "lat": 38.00710785382333,
+        "lon": 23.656172153388724,
+        "comment": "Penguin RX",
+        "url": "https://rpi.taila1ac3.ts.net/",
+        "device": "OpenWebRX 1.2.135"
     }
 ]
